@@ -6,7 +6,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 1,
     "termDisplayJa": "第1代",
-    "termDisplayEn": "1th",
+    "termDisplayEn": "1st",
     "nameJa": "伊藤 博文",
     "nameRuby": "いとう ひろぶみ",
     "nameEn": "Ito Hirobumi",
@@ -24,8 +24,8 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 860,
     "eraNameJa": "明治",
     "eraNameEn": "Meiji Era",
-    "partyOrFactionJa": "長州閥・立憲政友会",
-    "partyOrFactionEn": "Choshu Oligarchy / Seiyukai",
+    "partyOrFactionJa": "長州閥",
+    "partyOrFactionEn": "Choshu Oligarchy",
     "physicalStats": {
       "heightCm": 156,
       "heightNoteJa": "公式・公的身体記録に基づく（156cm）",
@@ -59,7 +59,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "極端な欧化主義への反発と不平等条約改正の挫折",
         "titleEn": "Backlash Against Westernization & Failed Treaty Revision",
-        "descriptionJa": "鹿鳴館での条約改正工作が国民的非難を浴び、三大事件建白運動など自由民権派の猛反発を受けて改正を断念し辞職。",
+        "descriptionJa": "鹿鳴館での条約改正工作が国民的非難を浴び、三大事件建白運動など自由民権派の猛反発を受けて改正交渉は無期延期となった（伊藤は翌年、初代枢密院議長に転身するため辞職）。",
         "descriptionEn": "His aggressive Westernization policy (Rokumeikan diplomacy) drew intense public backlash, forcing him to shelve treaty revision amidst civic unrest.",
         "source": "大久保利謙『伊藤博文』・『明治憲政史』"
       }
@@ -83,7 +83,7 @@ export const japanPrimeMinisters: Leader[] = [
         "year": "1887",
         "titleJa": "保安条例公布・鹿鳴館外交挫折",
         "titleEn": "Peace Preservation Ordinance & Rokumeikan Collapse",
-        "descriptionJa": "三大事件建白運動など自由民権派の運動を弾圧。井上馨外相の条約改正案頓挫により辞任へ。",
+        "descriptionJa": "三大事件建白運動など自由民権派の運動を弾圧。井上馨外相の条約改正案頓挫により井上外相が辞任。",
         "descriptionEn": "Suppressed Freedom and People's Rights Movement and faced popular outrage over Westernized diplomacy."
       },
       {
@@ -110,7 +110,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 2,
     "termDisplayJa": "第2代",
-    "termDisplayEn": "2th",
+    "termDisplayEn": "2nd",
     "nameJa": "黒田 清隆",
     "nameRuby": "くろだ きよたか",
     "nameEn": "Kuroda Kiyotaka",
@@ -119,8 +119,8 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Kuroda Kiyotaka (Kuroda Cabinet)",
     "birthDate": "1840-11-09",
     "deathDate": "1900-08-23",
-    "inaugurationAge": 48,
-    "deathAge": 60,
+    "inaugurationAge": 47,
+    "deathAge": 59,
     "birthPlaceJa": "薩摩国（鹿児島県）",
     "birthPlaceEn": "Kagoshima",
     "reignStart": "1888-04-30",
@@ -171,7 +171,7 @@ export const japanPrimeMinisters: Leader[] = [
     "keyEvents": [
       {
         "year": "1888",
-        "titleJa": "黒田内閣発足・超然主義声明",
+        "titleJa": "黒田内閣発足・翌年超然主義声明",
         "titleEn": "Inauguration & Transcendental Cabinet Doctrine",
         "descriptionJa": "政党の意向に拘束されず政府独自に政策を遂行する超然主義を言明。",
         "descriptionEn": "Declared government policy would operate independently of political party influence."
@@ -207,7 +207,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 3,
     "termDisplayJa": "第3代",
-    "termDisplayEn": "3th",
+    "termDisplayEn": "3rd",
     "nameJa": "山県 有朋",
     "nameRuby": "やまがた ありとも",
     "nameEn": "Yamagata Aritomo",
@@ -217,7 +217,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1838-06-14",
     "deathDate": "1922-02-01",
     "inaugurationAge": 51,
-    "deathAge": 84,
+    "deathAge": 83,
     "birthPlaceJa": "長州藩（山口県萩市）",
     "birthPlaceEn": "Hagi, Yamaguchi",
     "reignStart": "1889-12-24",
@@ -268,7 +268,7 @@ export const japanPrimeMinisters: Leader[] = [
     "keyEvents": [
       {
         "year": "1889",
-        "titleJa": "山県内閣発足・主権線と利益線提唱",
+        "titleJa": "山県内閣発足・翌年「主権線・利益線」提唱",
         "titleEn": "Inauguration & \"Line of Sovereignty and Advantage\"",
         "descriptionJa": "国土防衛の「主権線」と東アジア勢力圏の「利益線（朝鮮半島）」の防衛方針を表明。",
         "descriptionEn": "Outlined military doctrine defining Japan's homeland sovereignty and regional sphere of advantage."
@@ -337,19 +337,19 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryJa": "【第1次松方内閣】日本銀行を創立して金本位制を確立した日本財政の父。",
     "summaryEn": "[1st Matsukata Cabinet] Father of Japanese Public Finance who founded the Bank of Japan and established the gold standard.",
     "keyAchievementsJa": [
-      "松方デフレ改革による日本銀行創設と通貨信用の確立",
-      "不換紙幣を整理し銀本位制を確立。中央銀行として日本銀行を創立し、近代日本産業革命の強固な金融基盤を築いた。"
+      "大津事件の収拾と司法権独立の尊重・緊縮財政の堅持",
+      "来日中のロシア皇太子襲撃事件（大津事件）に際し、大審院による司法権の独立を守って日露関係の決裂を回避。財政規律の維持と近代産業育成を進めた。"
     ],
     "keyAchievementsEn": [
-      "Establishment of Bank of Japan & Sound Currency Foundation",
-      "Eliminated inconvertible paper money, founded the Bank of Japan, and established sound silver-standard monetary stability."
+      "Handling of the Otsu Incident & Preservation of Judicial Independence",
+      "Managed the diplomatic crisis following the Otsu Incident while respecting judicial independence, avoiding rupture with Russia."
     ],
     "positiveAspects": [
       {
-        "titleJa": "松方デフレ改革による日本銀行創設と通貨信用の確立",
-        "titleEn": "Establishment of Bank of Japan & Sound Currency Foundation",
-        "descriptionJa": "不換紙幣を整理し銀本位制を確立。中央銀行として日本銀行を創立し、近代日本産業革命の強固な金融基盤を築いた。",
-        "descriptionEn": "Eliminated inconvertible paper money, founded the Bank of Japan, and established sound silver-standard monetary stability.",
+        "titleJa": "大津事件の収拾と司法権独立の尊重・緊縮財政の堅持",
+        "titleEn": "Handling of the Otsu Incident & Preservation of Judicial Independence",
+        "descriptionJa": "来日中のロシア皇太子襲撃事件（大津事件）に際し、大審院による司法権の独立を守って日露関係の決裂を回避。財政規律の維持と近代産業育成を進めた。",
+        "descriptionEn": "Managed the diplomatic crisis following the Otsu Incident while respecting judicial independence, avoiding rupture with Russia.",
         "source": "大石嘉一郎『自由民権と大日本帝国憲法』"
       }
     ],
@@ -417,7 +417,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Ito Hirobumi (2nd Ito Cabinet)",
     "birthDate": "1841-10-16",
     "deathDate": "1909-10-26",
-    "inaugurationAge": 51,
+    "inaugurationAge": 50,
     "deathAge": 68,
     "birthPlaceJa": "周防国（山口県光市）",
     "birthPlaceEn": "Hikari, Yamaguchi",
@@ -426,8 +426,8 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 1484,
     "eraNameJa": "明治",
     "eraNameEn": "Meiji Era",
-    "partyOrFactionJa": "長州閥・立憲政友会",
-    "partyOrFactionEn": "Choshu Oligarchy / Seiyukai",
+    "partyOrFactionJa": "長州閥",
+    "partyOrFactionEn": "Choshu Oligarchy",
     "physicalStats": {
       "heightCm": 156,
       "heightNoteJa": "公式・公的身体記録に基づく（156cm）",
@@ -572,13 +572,6 @@ export const japanPrimeMinisters: Leader[] = [
     ],
     "keyEvents": [
       {
-        "year": "1896",
-        "titleJa": "明治三陸地震・大津波（死者2万2000名）",
-        "titleEn": "Meiji Sanriku Earthquake & Tsunami",
-        "descriptionJa": "M8.2の大地震と最大38mの巨大津波が東北太平洋岸を襲い、死者21,959名。",
-        "descriptionEn": "M8.2 earthquake generated a 38-meter tsunami ravaging Tohoku, claiming over 21,900 lives."
-      },
-      {
         "year": "1897",
         "titleJa": "貨幣法制定・金本位制の確立",
         "titleEn": "Coinage Act & Adoption of Gold Standard",
@@ -618,7 +611,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Ito Hirobumi (3rd Ito Cabinet)",
     "birthDate": "1841-10-16",
     "deathDate": "1909-10-26",
-    "inaugurationAge": 57,
+    "inaugurationAge": 56,
     "deathAge": 68,
     "birthPlaceJa": "周防国（山口県光市）",
     "birthPlaceEn": "Hikari, Yamaguchi",
@@ -627,8 +620,8 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 169,
     "eraNameJa": "明治",
     "eraNameEn": "Meiji Era",
-    "partyOrFactionJa": "長州閥・立憲政友会",
-    "partyOrFactionEn": "Choshu Oligarchy / Seiyukai",
+    "partyOrFactionJa": "長州閥",
+    "partyOrFactionEn": "Choshu Oligarchy",
     "physicalStats": {
       "heightCm": 156,
       "heightNoteJa": "公式・公的身体記録に基づく（156cm）",
@@ -709,7 +702,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1838-03-11",
     "deathDate": "1922-01-10",
     "inaugurationAge": 60,
-    "deathAge": 84,
+    "deathAge": 83,
     "birthPlaceJa": "肥前国（佐賀県佐賀市）",
     "birthPlaceEn": "Saga",
     "reignStart": "1898-06-30",
@@ -717,8 +710,8 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 131,
     "eraNameJa": "明治",
     "eraNameEn": "Meiji Era",
-    "partyOrFactionJa": "憲政党・立憲同志会",
-    "partyOrFactionEn": "Kenseito / Constitutional",
+    "partyOrFactionJa": "憲政党",
+    "partyOrFactionEn": "Kenseito",
     "physicalStats": {
       "heightCm": 178,
       "heightNoteJa": "公式・公的身体記録に基づく（178cm）",
@@ -736,13 +729,13 @@ export const japanPrimeMinisters: Leader[] = [
       "板垣退助とともに憲政党を結成し、藩閥以外から衆議院第一党を基盤とする日本初の政党内閣を組織した。"
     ],
     "keyAchievementsEn": [
-      "Inauguration of Japan's First Democratic Party Cabinet (Waidan Cabinet)",
+      "Inauguration of Japan's First Democratic Party Cabinet (Waihan Cabinet)",
       "Formed Japan's historic first political party cabinet with Itagaki Taisuke, pioneering democratic parliamentary governance."
     ],
     "positiveAspects": [
       {
         "titleJa": "憲政史上初の政党内閣「隈板内閣」樹立と民意の国政反映",
-        "titleEn": "Inauguration of Japan's First Democratic Party Cabinet (Waidan Cabinet)",
+        "titleEn": "Inauguration of Japan's First Democratic Party Cabinet (Waihan Cabinet)",
         "descriptionJa": "板垣退助とともに憲政党を結成し、藩閥以外から衆議院第一党を基盤とする日本初の政党内閣を組織した。",
         "descriptionEn": "Formed Japan's historic first political party cabinet with Itagaki Taisuke, pioneering democratic parliamentary governance.",
         "source": "林茂『政党と軍隊』"
@@ -761,7 +754,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "year": "1898",
         "titleJa": "隈板内閣発足（憲政史上初の政党内閣）",
-        "titleEn": "Waidan Cabinet (First Party Cabinet in Japan)",
+        "titleEn": "Waihan Cabinet (First Party Cabinet in Japan)",
         "descriptionJa": "大隈重信（首相）と板垣退助（内相）が率いる憲政党による日本初の政党内閣が成立。",
         "descriptionEn": "Okuma Shigenobu and Itagaki Taisuke formed Japan's historic first-ever party-based government."
       },
@@ -799,7 +792,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1838-06-14",
     "deathDate": "1922-02-01",
     "inaugurationAge": 60,
-    "deathAge": 84,
+    "deathAge": 83,
     "birthPlaceJa": "長州藩（山口県萩市）",
     "birthPlaceEn": "Hagi, Yamaguchi",
     "reignStart": "1898-11-08",
@@ -857,7 +850,7 @@ export const japanPrimeMinisters: Leader[] = [
       },
       {
         "year": "1900",
-        "titleJa": "治安警察法制定・文官任用令改正",
+        "titleJa": "治安警察法制定・文官任用令改正（1899年）",
         "titleEn": "Public Order Police Law & Civil Service Reform",
         "descriptionJa": "労働運動・社会運動を厳しく取り締まる治安警察法を公布。官僚機構を政党から遮断。",
         "descriptionEn": "Promulgated strict public order laws restricting labor unions and fortified bureaucratic independence."
@@ -994,7 +987,7 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 1680,
     "eraNameJa": "明治",
     "eraNameEn": "Meiji Era",
-    "partyOrFactionJa": "長州閥・立憲同志会",
+    "partyOrFactionJa": "長州閥",
     "partyOrFactionEn": "Choshu Oligarchy",
     "physicalStats": {
       "heightCm": 160,
@@ -1037,7 +1030,7 @@ export const japanPrimeMinisters: Leader[] = [
     "keyEvents": [
       {
         "year": "1901",
-        "titleJa": "官営八幡製鉄所操業開始・田中正造直訴",
+        "titleJa": "官営八幡製鉄所開業式・田中正造直訴",
         "titleEn": "Yawata Steel Operational & Tanaka Emperor Petition",
         "descriptionJa": "八幡製鉄所が火入れ操業開始。足尾鉱毒被害で田中正造が明治天皇に直訴を試みる。",
         "descriptionEn": "First blast furnace blown at Yawata; Tanaka Shozo attempted a direct appeal to the Meiji Emperor."
@@ -1096,8 +1089,8 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Saionji Kinmochi (1st Saionji Cabinet)",
     "birthDate": "1849-12-07",
     "deathDate": "1940-11-24",
-    "inaugurationAge": 57,
-    "deathAge": 91,
+    "inaugurationAge": 56,
+    "deathAge": 90,
     "birthPlaceJa": "山城国（京都府）",
     "birthPlaceEn": "Kyoto",
     "reignStart": "1906-01-07",
@@ -1195,7 +1188,7 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 1142,
     "eraNameJa": "明治",
     "eraNameEn": "Meiji Era",
-    "partyOrFactionJa": "長州閥・立憲同志会",
+    "partyOrFactionJa": "長州閥",
     "partyOrFactionEn": "Choshu Oligarchy",
     "physicalStats": {
       "heightCm": 160,
@@ -1230,8 +1223,8 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "大逆事件（幸徳秋水らの処刑）と特別高等警察の設置",
         "titleEn": "High Treason Incident Executions & Special Higher Police",
-        "descriptionJa": "明治天皇暗殺計画を口実に幸徳秋水ら社会主義者・無政府主義者24名を大逆罪で処刑（証拠捏造多数）。思想弾圧機関「特高」を新設。",
-        "descriptionEn": "Executed 24 socialists and anarchists in the controversial High Treason trial and established the authoritarian Special Higher Police.",
+        "descriptionJa": "明治天皇暗殺計画を口実に幸徳秋水ら社会主義者・無政府主義者24名に死刑判決を下し、うち12名を処刑（12名は無期懲役に減刑）（証拠捏造多数）。思想弾圧機関「特高」を新設。",
+        "descriptionEn": "Sentenced 24 socialists to death (12 executed, 12 commuted) and anarchists in the controversial High Treason trial and established the authoritarian Special Higher Police.",
         "source": "神崎清『大逆事件』"
       }
     ],
@@ -1290,8 +1283,8 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Saionji Kinmochi (2nd Saionji Cabinet)",
     "birthDate": "1849-12-07",
     "deathDate": "1940-11-24",
-    "inaugurationAge": 62,
-    "deathAge": 91,
+    "inaugurationAge": 61,
+    "deathAge": 90,
     "birthPlaceJa": "山城国（京都府）",
     "birthPlaceEn": "Kyoto",
     "reignStart": "1911-08-30",
@@ -1314,19 +1307,19 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryJa": "【第2次西園寺内閣】自由主義を学び政友会総裁として政権を担当した「最後の元老」。立命館創始者。",
     "summaryEn": "[2nd Saionji Cabinet] The 'Last Genro' who championed liberal constitutionalism and founded Ritsumeikan.",
     "keyAchievementsJa": [
-      "工場法の制定（初の労働者保護立法）と財政再建推進",
-      "幼年者・女性労働者の就業時間制限等を定めた日本初の労働保護法「工場法」を成立させ、行政整理・財政再建を推進。"
+      "緊縮財政・行財政整理の推進と辛亥革命への不干渉方針",
+      "日露戦後の財政危機に対し行財政整理・緊縮予算を推進し、陸軍の二個師団増設要求を拒否。清朝の辛亥革命に対しては列強協調・不干渉方針を貫いた。"
     ],
     "keyAchievementsEn": [
-      "Enactment of Factory Act (First Worker Protection Law)",
-      "Enacted Japan's landmark first progressive labor law, the Factory Act, protecting women and minor factory workers."
+      "Fiscal Retrenchment & Non-Intervention Policy during the Xinhai Revolution",
+      "Pursued fiscal austerity after the Russo-Japanese War, resisted Army demands for two new divisions, and maintained non-intervention during China's Xinhai Revolution."
     ],
     "positiveAspects": [
       {
-        "titleJa": "工場法の制定（初の労働者保護立法）と財政再建推進",
-        "titleEn": "Enactment of Factory Act (First Worker Protection Law)",
-        "descriptionJa": "幼年者・女性労働者の就業時間制限等を定めた日本初の労働保護法「工場法」を成立させ、行政整理・財政再建を推進。",
-        "descriptionEn": "Enacted Japan's landmark first progressive labor law, the Factory Act, protecting women and minor factory workers.",
+        "titleJa": "緊縮財政・行財政整理の推進と辛亥革命への不干渉方針",
+        "titleEn": "Fiscal Retrenchment & Non-Intervention Policy during the Xinhai Revolution",
+        "descriptionJa": "日露戦後の財政危機に対し行財政整理・緊縮予算を推進し、陸軍の二個師団増設要求を拒否。清朝の辛亥革命に対しては列強協調・不干渉方針を貫いた。",
+        "descriptionEn": "Pursued fiscal austerity after the Russo-Japanese War, resisted Army demands for two new divisions, and maintained non-intervention during China's Xinhai Revolution.",
         "source": "原田熊雄『西園寺公と政局』"
       }
     ],
@@ -1340,13 +1333,6 @@ export const japanPrimeMinisters: Leader[] = [
       }
     ],
     "keyEvents": [
-      {
-        "year": "1911",
-        "titleJa": "工場法公布",
-        "titleEn": "Factory Act Promulgated",
-        "descriptionJa": "日本初の労働者保護立法として少年・女子労働者の労働時間制限等を規定。",
-        "descriptionEn": "Enacted Japan's first labor protection law regulating working hours for women and minors."
-      },
       {
         "year": "1912",
         "titleJa": "明治天皇崩御・「大正」改元",
@@ -1446,10 +1432,10 @@ export const japanPrimeMinisters: Leader[] = [
       },
       {
         "year": "1913",
-        "titleJa": "大正政変・桂内閣総辞職（在任53日）",
+        "titleJa": "大正政変・桂内閣総辞職（在任62日）",
         "titleEn": "Taisho Political Crisis & Resignation",
-        "descriptionJa": "尾崎行雄の「玉座を胸壁とし」弾劾演説と数万人の議会包囲デモにより、わずか53日で退陣。",
-        "descriptionEn": "Ozaki Yukio's famous parliamentary speech and massive crowds surrounding the Diet forced Katsura out in 53 days."
+        "descriptionJa": "尾崎行雄の「玉座を胸壁とし」弾劾演説と数万人の議会包囲デモにより、わずか62日で退陣。",
+        "descriptionEn": "Ozaki Yukio's famous parliamentary speech and massive crowds surrounding the Diet forced Katsura out in 62 days."
       }
     ],
     "sources": [
@@ -1477,7 +1463,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Yamamoto Gonnohyoe (1st Yamamoto Cabinet)",
     "birthDate": "1852-11-26",
     "deathDate": "1933-12-09",
-    "inaugurationAge": 61,
+    "inaugurationAge": 60,
     "deathAge": 81,
     "birthPlaceJa": "薩摩国（鹿児島県）",
     "birthPlaceEn": "Kagoshima",
@@ -1575,7 +1561,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1838-03-11",
     "deathDate": "1922-01-10",
     "inaugurationAge": 76,
-    "deathAge": 84,
+    "deathAge": 83,
     "birthPlaceJa": "肥前国（佐賀県佐賀市）",
     "birthPlaceEn": "Saga",
     "reignStart": "1914-04-16",
@@ -1583,8 +1569,8 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 907,
     "eraNameJa": "大正",
     "eraNameEn": "Taisho Era",
-    "partyOrFactionJa": "憲政党・立憲同志会",
-    "partyOrFactionEn": "Kenseito / Constitutional",
+    "partyOrFactionJa": "無所属（立憲同志会等与党）",
+    "partyOrFactionEn": "Independent (Rikken Doshikai coalition)",
     "physicalStats": {
       "heightCm": 178,
       "heightNoteJa": "公式・公的身体記録に基づく（178cm）",
@@ -1667,7 +1653,7 @@ export const japanPrimeMinisters: Leader[] = [
     "nameRuby": "てらうち まさたけ",
     "nameEn": "Terauchi Masatake",
     "imageUrl": "./portraits/jp-pm-18.jpg",
-    "imageCaptionJa": "寺内 正毅（寺内地内閣）",
+    "imageCaptionJa": "寺内 正毅（寺内内閣）",
     "imageCaptionEn": "Official Portrait of Terauchi Masatake (Terauchi Cabinet)",
     "birthDate": "1852-02-24",
     "deathDate": "1919-11-03",
@@ -1692,7 +1678,7 @@ export const japanPrimeMinisters: Leader[] = [
       "weightNoteEn": "Documented approx. 63 kg in official records",
       "weightSource": "国会要覧・公的アーカイブ"
     },
-    "summaryJa": "【寺内地内閣】初代朝鮮総督。シベリア出兵を決定したが全国米騒動で総辞職。",
+    "summaryJa": "【寺内内閣】初代朝鮮総督。シベリア出兵を決定したが全国米騒動で総辞職。",
     "summaryEn": "[Terauchi Cabinet] First Governor-General of Korea who launched Siberian Intervention and resigned amid 1918 Rice Riots.",
     "keyAchievementsJa": [
       "西原借款による対中外交主導と工業生産高の農業逆転",
@@ -1792,7 +1778,7 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryJa": "【原内閣】日本初の本格的政党内閣を樹立した平民宰相。東京駅で刺殺される。",
     "summaryEn": "[Hara Cabinet] First commoner to form a true party cabinet; assassinated at Tokyo Station.",
     "keyAchievementsJa": [
-      "平民宰相による本格的政党内閣の確立と高等教育・鉄道インフラ四大学制改革",
+      "平民宰相による本格的政党内閣の確立と高等教育・鉄道インフラ四大政綱・大学令改革",
       "爵位を持たない平民出身首相として政友会内閣を組織。帝国大学・単科大学を全国に増設（大学令）し、全国鉄道網を整備。"
     ],
     "keyAchievementsEn": [
@@ -1801,7 +1787,7 @@ export const japanPrimeMinisters: Leader[] = [
     ],
     "positiveAspects": [
       {
-        "titleJa": "平民宰相による本格的政党内閣の確立と高等教育・鉄道インフラ四大学制改革",
+        "titleJa": "平民宰相による本格的政党内閣の確立と高等教育・鉄道インフラ四大政綱・大学令改革",
         "titleEn": "First Commoner Prime Minister, Stable Party Rule & Education Expansion",
         "descriptionJa": "爵位を持たない平民出身首相として政友会内閣を組織。帝国大学・単科大学を全国に増設（大学令）し、全国鉄道網を整備。",
         "descriptionEn": "Established first true party cabinet governed by a commoner statesman; radically expanded national universities and railway arteries.",
@@ -1812,7 +1798,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "男子普通選挙法の頑迷な拒否と政友会利益誘導政治",
         "titleEn": "Refusal of Universal Suffrage & Partisan Patronage",
-        "descriptionJa": "民衆の悲願であった男子普通選挙法案を一貫して否決・葬り去った。鉄道敷設などを党利党略で地元配分する「ポジショントーク」政治が批判された。",
+        "descriptionJa": "民衆の悲願であった男子普通選挙法案を一貫して否決・葬り去った。鉄道敷設などを党利党略で地元配分する「我田引鉄」など利益誘導政治が批判された。",
         "descriptionEn": "Adamantly resisted universal male suffrage and built an extensive partisan patronage machine, drawing vehement democratic protests.",
         "source": "川田稔『原敬と山県有朋』"
       }
@@ -1850,7 +1836,7 @@ export const japanPrimeMinisters: Leader[] = [
         "year": "1921",
         "titleJa": "原首相暗殺事件（東京駅丸の内南口）",
         "titleEn": "Assassination of Prime Minister Hara",
-        "descriptionJa": "国会へ向かう途中の東京駅で右翼青年中岡艮一に短刀で刺殺され現職急死。",
+        "descriptionJa": "立憲政友会近畿大会へ向かう途中の東京駅で右翼青年中岡艮一に短刀で刺殺され現職急死。",
         "descriptionEn": "PM Hara was stabbed to death at Tokyo Station by a right-wing fanatic, shocking the nation."
       }
     ],
@@ -1880,7 +1866,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1854-09-19",
     "deathDate": "1936-02-26",
     "inaugurationAge": 67,
-    "deathAge": 82,
+    "deathAge": 81,
     "birthPlaceJa": "江戸（東京都港区）",
     "birthPlaceEn": "Tokyo",
     "reignStart": "1921-11-13",
@@ -1903,7 +1889,7 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryJa": "【高橋内閣】積極財政で世界恐慌を最速脱出した日本のケインズ。二・二六事件で暗殺。",
     "summaryEn": "[Takahashi Cabinet] Pioneered Keynesian stimulus to defeat Great Depression; murdered in 2-26 coup.",
     "keyAchievementsJa": [
-      "原敬暗殺後の政局速やかな安定とワシントン海軍軍縮条約の批准",
+      "原敬暗殺後の政局速やかな安定とワシントン海軍軍縮条約の調印",
       "原首相遭難の激震の中で全閣僚を留任させ政局を迅速に安定化。ワシントン会議の海軍軍縮条約・九カ国条約の受諾を主導。"
     ],
     "keyAchievementsEn": [
@@ -1912,7 +1898,7 @@ export const japanPrimeMinisters: Leader[] = [
     ],
     "positiveAspects": [
       {
-        "titleJa": "原敬暗殺後の政局速やかな安定とワシントン海軍軍縮条約の批准",
+        "titleJa": "原敬暗殺後の政局速やかな安定とワシントン海軍軍縮条約の調印",
         "titleEn": "Immediate Political Stabilization After Hara Assassination & Washington Treaty",
         "descriptionJa": "原首相遭難の激震の中で全閣僚を留任させ政局を迅速に安定化。ワシントン会議の海軍軍縮条約・九カ国条約の受諾を主導。",
         "descriptionEn": "Stabilized the nation immediately after Prime Minister Hara's tragic assassination and secured the ratification of the Washington Naval Treaty.",
@@ -1930,7 +1916,7 @@ export const japanPrimeMinisters: Leader[] = [
     ],
     "keyEvents": [
       {
-        "year": "1921",
+        "year": "1922",
         "titleJa": "高橋是清内閣発足・ワシントン会議調印",
         "titleEn": "Inauguration & Washington Naval Conference",
         "descriptionJa": "主力艦保有比率（米英5：日3）の軍縮条約、九カ国条約（中国主権尊重）調印。日英同盟解消。",
@@ -1960,7 +1946,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 21,
     "termDisplayJa": "第21代",
-    "termDisplayEn": "21th",
+    "termDisplayEn": "21st",
     "nameJa": "加藤 友三郎",
     "nameRuby": "かとう ともさぶろう",
     "nameEn": "Kato Tomosaburo",
@@ -2013,7 +1999,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "軍縮への海軍部内強硬派の反発と財政緊縮の難航",
         "titleEn": "Internal Naval Backlash Over Disarmament & Health Collapse",
-        "descriptionJa": "ワシントン軍縮条約の「対米7割未満」決定に海軍強硬派（艦隊派）が激しく反発。在任中に病状が悪化し施策半ばで胃癌により急逝。",
+        "descriptionJa": "ワシントン軍縮条約の「対米7割未満」決定に海軍強硬派（艦隊派）が激しく反発。在任中に病状が悪化し施策半ばで大腸癌により急逝。",
         "descriptionEn": "Faced bitter opposition from hardline naval officers over the Washington Naval Treaty; fell fatally ill before completing reforms.",
         "source": "外務省編『日本外交文書 ワシントン会議』"
       }
@@ -2021,7 +2007,7 @@ export const japanPrimeMinisters: Leader[] = [
     "keyEvents": [
       {
         "year": "1922",
-        "titleJa": "全国水平社結成・日本共産党非合法創立",
+        "titleJa": "日本共産党非合法創立",
         "titleEn": "National Levelers Association & JCP Founded",
         "descriptionJa": "部落差別撤廃を目指す全国水平社が創立。コミンテルン指導下で共産党が秘密結成。",
         "descriptionEn": "Founding of Buraku liberation movement; secret formation of Japanese Communist Party."
@@ -2057,7 +2043,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 22,
     "termDisplayJa": "第22代",
-    "termDisplayEn": "22th",
+    "termDisplayEn": "22nd",
     "nameJa": "山本 権兵衛",
     "nameRuby": "やまもと ごんのひょうえ",
     "nameEn": "Yamamoto Gonnohyoe",
@@ -2066,7 +2052,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Yamamoto Gonnohyoe (2nd Yamamoto Cabinet)",
     "birthDate": "1852-11-26",
     "deathDate": "1933-12-09",
-    "inaugurationAge": 71,
+    "inaugurationAge": 70,
     "deathAge": 81,
     "birthPlaceJa": "薩摩国（鹿児島県）",
     "birthPlaceEn": "Kagoshima",
@@ -2120,8 +2106,8 @@ export const japanPrimeMinisters: Leader[] = [
         "year": "1923",
         "titleJa": "関東大震災発生（M7.9・死者行方不明10万5000名）",
         "titleEn": "Great Kanto Earthquake (M7.9, 105,000 dead)",
-        "descriptionJa": "就任翌日に相模湾を震源とする巨大地震と大火災が帝都を襲撃。東京・横浜が焦土と化す。",
-        "descriptionEn": "Catastrophic M7.9 earthquake and firestorms destroyed Tokyo and Yokohama one day after appointment."
+        "descriptionJa": "相模湾を震源とする巨大地震と大火災が帝都を襲撃し、翌9月2日に地震内閣として組閣。東京・横浜が焦土と化す。",
+        "descriptionEn": "Catastrophic M7.9 earthquake and firestorms destroyed Tokyo and Yokohama prompting formation of his cabinet the next day."
       },
       {
         "year": "1923",
@@ -2154,7 +2140,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 23,
     "termDisplayJa": "第23代",
-    "termDisplayEn": "23th",
+    "termDisplayEn": "23rd",
     "nameJa": "清浦 奎吾",
     "nameRuby": "きようら けいご",
     "nameEn": "Kiyoura Keigo",
@@ -2163,7 +2149,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Kiyoura Keigo (Kiyoura Cabinet)",
     "birthDate": "1850-03-27",
     "deathDate": "1942-11-05",
-    "inaugurationAge": 74,
+    "inaugurationAge": 73,
     "deathAge": 92,
     "birthPlaceJa": "肥後国（熊本県山鹿市）",
     "birthPlaceEn": "Yamaga, Kumamoto",
@@ -2357,7 +2343,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Wakatsuki Reijiro (1st Wakatsuki Cabinet)",
     "birthDate": "1866-03-21",
     "deathDate": "1949-11-20",
-    "inaugurationAge": 60,
+    "inaugurationAge": 59,
     "deathAge": 83,
     "birthPlaceJa": "出雲国（島根県松江市）",
     "birthPlaceEn": "Matsue, Shimane",
@@ -2366,8 +2352,8 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 445,
     "eraNameJa": "大正〜昭和",
     "eraNameEn": "Taisho to Showa",
-    "partyOrFactionJa": "憲政会・立憲民政党",
-    "partyOrFactionEn": "Minseito",
+    "partyOrFactionJa": "憲政会",
+    "partyOrFactionEn": "Kenseikai",
     "physicalStats": {
       "heightCm": 162,
       "heightNoteJa": "公式・公的身体記録に基づく（162cm）",
@@ -2443,11 +2429,11 @@ export const japanPrimeMinisters: Leader[] = [
     "nameRuby": "たなか ぎいち",
     "nameEn": "Tanaka Giichi",
     "imageUrl": "./portraits/jp-pm-26.jpg",
-    "imageCaptionJa": "田中 義一（田中義内心閣）",
+    "imageCaptionJa": "田中 義一（田中義一内閣）",
     "imageCaptionEn": "Official Portrait of Tanaka Giichi (Tanaka Giichi Cabinet)",
     "birthDate": "1864-07-25",
     "deathDate": "1929-09-29",
-    "inaugurationAge": 63,
+    "inaugurationAge": 62,
     "deathAge": 65,
     "birthPlaceJa": "長州藩（山口県萩市）",
     "birthPlaceEn": "Hagi, Yamaguchi",
@@ -2468,7 +2454,7 @@ export const japanPrimeMinisters: Leader[] = [
       "weightNoteEn": "Documented approx. 72 kg in official records",
       "weightSource": "国会要覧・公的アーカイブ"
     },
-    "summaryJa": "【田中義内心閣】山東出兵など対中強硬外交を展開。張作霖爆殺事件の責任で昭和天皇の不興を買い退陣。",
+    "summaryJa": "【田中義一内閣】山東出兵など対中強硬外交を展開。張作霖爆殺事件の責任で昭和天皇の不興を買い退陣。",
     "summaryEn": "[Tanaka Giichi Cabinet] Launched Shandong Expeditions and resigned after Emperor Showa scolded his handling of Zhang Zuolin's assassination.",
     "keyAchievementsJa": [
       "3週間モラトリアム緊急勅令と日銀特融による金融恐慌の電撃収拾",
@@ -2542,7 +2528,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageUrl": "./portraits/jp-pm-27.jpg",
     "imageCaptionJa": "濱口 雄幸（濱口内閣）",
     "imageCaptionEn": "Official Portrait of Hamaguchi Osachi (Hamaguchi Cabinet)",
-    "birthDate": "1870-04-01",
+    "birthDate": "1870-05-01",
     "deathDate": "1931-08-26",
     "inaugurationAge": 59,
     "deathAge": 61,
@@ -2650,7 +2636,7 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 243,
     "eraNameJa": "昭和",
     "eraNameEn": "Early Showa",
-    "partyOrFactionJa": "憲政会・立憲民政党",
+    "partyOrFactionJa": "立憲民政党",
     "partyOrFactionEn": "Minseito",
     "physicalStats": {
       "heightCm": 162,
@@ -2732,7 +2718,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1855-06-04",
     "deathDate": "1932-05-15",
     "inaugurationAge": 76,
-    "deathAge": 77,
+    "deathAge": 76,
     "birthPlaceJa": "備中国（岡山県岡山市）",
     "birthPlaceEn": "Okayama",
     "reignStart": "1931-12-13",
@@ -2826,10 +2812,10 @@ export const japanPrimeMinisters: Leader[] = [
     "imageUrl": "./portraits/jp-pm-30.jpg",
     "imageCaptionJa": "斎藤 実（斎藤内閣（挙国一致））",
     "imageCaptionEn": "Official Portrait of Saito Makoto (Saito Cabinet)",
-    "birthDate": "1858-10-27",
+    "birthDate": "1858-12-02",
     "deathDate": "1936-02-26",
-    "inaugurationAge": 74,
-    "deathAge": 78,
+    "inaugurationAge": 73,
+    "deathAge": 77,
     "birthPlaceJa": "陸奥国（岩手県奥州市）",
     "birthPlaceEn": "Oshu, Iwate",
     "reignStart": "1932-05-26",
@@ -2923,7 +2909,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 31,
     "termDisplayJa": "第31代",
-    "termDisplayEn": "31th",
+    "termDisplayEn": "31st",
     "nameJa": "岡田 啓介",
     "nameRuby": "おかだ けいすけ",
     "nameEn": "Okada Keisuke",
@@ -3000,7 +2986,7 @@ export const japanPrimeMinisters: Leader[] = [
         "year": "1936",
         "titleJa": "二・二六事件勃発（岡田首相官邸脱出）",
         "titleEn": "February 26 Incident (Military Coup Attempt)",
-        "descriptionJa": "陸軍皇道派青年将校が1400名の兵を率いてクーデター。斎藤内大臣・高橋蔵相らを暗殺。岡田は女中機転で脱出。",
+        "descriptionJa": "陸軍皇道派青年将校が1400名の兵を率いてクーデター。斎藤内大臣・高橋蔵相らを暗殺。岡田は女中の機転で脱出。",
         "descriptionEn": "Imperial Army rebels seized central Tokyo, assassinating key ministers; PM Okada narrowly escaped."
       }
     ],
@@ -3020,7 +3006,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 32,
     "termDisplayJa": "第32代",
-    "termDisplayEn": "32th",
+    "termDisplayEn": "32nd",
     "nameJa": "広田 弘毅",
     "nameRuby": "ひろた こうき",
     "nameEn": "Hirota Koki",
@@ -3090,7 +3076,7 @@ export const japanPrimeMinisters: Leader[] = [
         "year": "1936",
         "titleJa": "日独防共協定締結",
         "titleEn": "Anti-Comintern Pact Signed with Nazi Germany",
-        "descriptionJa": "ソビエト・共産インターナショナルに対抗しナチス・ドイツと軍事協定を締結。",
+        "descriptionJa": "ソビエト・共産インターナショナルに対抗しナチス・ドイツと防共協定を締結。",
         "descriptionEn": "Signed pact with Nazi Germany directed against the Communist International."
       },
       {
@@ -3117,7 +3103,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 33,
     "termDisplayJa": "第33代",
-    "termDisplayEn": "33th",
+    "termDisplayEn": "33rd",
     "nameJa": "林 銑十郎",
     "nameRuby": "はやし せんじゅうろう",
     "nameEn": "Hayashi Senjuro",
@@ -3126,8 +3112,8 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Hayashi Senjuro (Hayashi Cabinet)",
     "birthDate": "1876-02-23",
     "deathDate": "1943-02-04",
-    "inaugurationAge": 61,
-    "deathAge": 67,
+    "inaugurationAge": 60,
+    "deathAge": 66,
     "birthPlaceJa": "石川県 金沢市",
     "birthPlaceEn": "Kanazawa, Ishikawa",
     "reignStart": "1937-02-02",
@@ -3170,7 +3156,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "政党を敵視した独善的政権運営と「食い逃げ解散」",
         "titleEn": "Contempt for Diet Parties & Dishonorable 'Dine-and-Dash' Dissolution",
-        "descriptionJa": "政党を「利己的集団」として公然と排斥。議会と全面衝突して予算成立直後に「食い逃げ解散」を強行するも総選挙で与党ゼロの壊滅的敗北。",
+        "descriptionJa": "政党を「利己的集団」として公然と排斥。議会と全面衝突して予算成立直後に「食い逃げ解散」を強行するも総選挙で親政府派の惨敗の壊滅的敗北。",
         "descriptionEn": "Openly dismissed democratic parties; staged a retaliatory dissolution of parliament ('dine-and-dash') only to win zero seats in a humiliating defeat.",
         "source": "戸部良一『林銑十郎伝』"
       }
@@ -3209,7 +3195,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Konoe Fumimaro (1st Konoe Cabinet)",
     "birthDate": "1891-10-12",
     "deathDate": "1945-12-16",
-    "inaugurationAge": 46,
+    "inaugurationAge": 45,
     "deathAge": 54,
     "birthPlaceJa": "東京府（東京都千代田区）",
     "birthPlaceEn": "Tokyo",
@@ -3218,8 +3204,8 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 580,
     "eraNameJa": "昭和",
     "eraNameEn": "Prewar Showa",
-    "partyOrFactionJa": "五摂家筆頭・大政翼賛会",
-    "partyOrFactionEn": "Aristocracy / Yokusankai",
+    "partyOrFactionJa": "五摂家筆頭（無所属）",
+    "partyOrFactionEn": "Aristocracy (Independent)",
     "physicalStats": {
       "heightCm": 180,
       "heightNoteJa": "公式・公的身体記録に基づく（180cm）",
@@ -3233,7 +3219,7 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryJa": "【第1次近衛内閣】日中戦争泥沼化、日独伊三国同盟、大政翼賛会を主導。終戦後に服毒自決。",
     "summaryEn": "[1st Konoe Cabinet] Led Japan into the Sino-Japanese War and Tripartite Pact; committed suicide in 1945.",
     "keyAchievementsJa": [
-      "厚生省の創設と国民皆保険・国民健康保険法の制定",
+      "厚生省の創設と国民健康保険法の制定",
       "国民生活の保健衛生と社会保障を一元化する「厚生省」を新設。国民健康保険法を制定し、戦後日本の皆保険制度の礎を築いた。"
     ],
     "keyAchievementsEn": [
@@ -3242,7 +3228,7 @@ export const japanPrimeMinisters: Leader[] = [
     ],
     "positiveAspects": [
       {
-        "titleJa": "厚生省の創設と国民皆保険・国民健康保険法の制定",
+        "titleJa": "厚生省の創設と国民健康保険法の制定",
         "titleEn": "Founding of Ministry of Health and Welfare & National Health Insurance Act",
         "descriptionJa": "国民生活の保健衛生と社会保障を一元化する「厚生省」を新設。国民健康保険法を制定し、戦後日本の皆保険制度の礎を築いた。",
         "descriptionEn": "Established the Ministry of Health and Welfare and enacted the foundational National Health Insurance Act for working families.",
@@ -3306,8 +3292,8 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Hiranuma Kiichiro (Hiranuma Cabinet)",
     "birthDate": "1867-10-25",
     "deathDate": "1952-08-22",
-    "inaugurationAge": 72,
-    "deathAge": 85,
+    "inaugurationAge": 71,
+    "deathAge": 84,
     "birthPlaceJa": "美作国（岡山県津山市）",
     "birthPlaceEn": "Tsuyama, Okayama",
     "reignStart": "1939-01-05",
@@ -3315,7 +3301,7 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 237,
     "eraNameJa": "昭和",
     "eraNameEn": "Prewar Showa",
-    "partyOrFactionJa": "国本社総裁・司法官僚",
+    "partyOrFactionJa": "元国本社総裁・司法官僚",
     "partyOrFactionEn": "Kokuhonsha / Judicial",
     "physicalStats": {
       "heightCm": 168,
@@ -3396,8 +3382,8 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Abe Nobuyuki (Abe Nobuyuki Cabinet)",
     "birthDate": "1875-11-24",
     "deathDate": "1953-09-07",
-    "inaugurationAge": 64,
-    "deathAge": 78,
+    "inaugurationAge": 63,
+    "deathAge": 77,
     "birthPlaceJa": "石川県 金沢市",
     "birthPlaceEn": "Kanazawa, Ishikawa",
     "reignStart": "1939-08-30",
@@ -3482,11 +3468,11 @@ export const japanPrimeMinisters: Leader[] = [
     "nameRuby": "よない みつまさ",
     "nameEn": "Yonai Mitsumasa",
     "imageUrl": "./portraits/jp-pm-37.jpg",
-    "imageCaptionJa": "米内 光政（米内心閣）",
+    "imageCaptionJa": "米内 光政（米内内閣）",
     "imageCaptionEn": "Official Portrait of Yonai Mitsumasa (Yonai Cabinet)",
     "birthDate": "1880-03-02",
     "deathDate": "1948-04-20",
-    "inaugurationAge": 60,
+    "inaugurationAge": 59,
     "deathAge": 68,
     "birthPlaceJa": "岩手県 盛岡市",
     "birthPlaceEn": "Morioka, Iwate",
@@ -3507,8 +3493,8 @@ export const japanPrimeMinisters: Leader[] = [
       "weightNoteEn": "Documented approx. 75 kg in official records",
       "weightSource": "国会要覧・公的アーカイブ"
     },
-    "summaryJa": "【米内心閣】山本五十六らと日独伊三国同盟に頑強に反対。陸軍の陸相単独辞任により倒閣された。",
-    "summaryEn": "[Yonai Cabinet] Stanchly opposed the Axis Tripartite Pact alongside Yamamoto Isoroku until toppled by the Army.",
+    "summaryJa": "【米内内閣】山本五十六らと日独伊三国同盟に頑強に反対。陸軍の陸相単独辞任により倒閣された。",
+    "summaryEn": "[Yonai Cabinet] Staunchly opposed the Axis Tripartite Pact alongside Yamamoto Isoroku until toppled by the Army.",
     "keyAchievementsJa": [
       "日独伊三国軍事同盟の断固たる阻止と対米英協調路線の死守",
       "海軍リベラル派の長老として、対米戦争を不可避とする日独伊三国同盟の締結要求を命がけで拒絶し平和維持に全力を尽くした。"
@@ -3576,7 +3562,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Konoe Fumimaro (2nd Konoe Cabinet)",
     "birthDate": "1891-10-12",
     "deathDate": "1945-12-16",
-    "inaugurationAge": 49,
+    "inaugurationAge": 48,
     "deathAge": 54,
     "birthPlaceJa": "東京府（東京都千代田区）",
     "birthPlaceEn": "Tokyo",
@@ -3644,7 +3630,7 @@ export const japanPrimeMinisters: Leader[] = [
         "year": "1941",
         "titleJa": "日ソ中立条約締結",
         "titleEn": "Soviet-Japanese Neutrality Pact Signed",
-        "descriptionJa": "モスクワで松岡外相とスターリンが調印。相互不可侵・中立を約束。",
+        "descriptionJa": "モスクワで松岡外相とモロトフ外相が調印（スターリン立会い）。相互不可侵・中立を約束。",
         "descriptionEn": "Signed 5-year neutrality treaty in Moscow ensuring non-aggression on northern frontier."
       }
     ],
@@ -3673,7 +3659,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Konoe Fumimaro (3rd Konoe Cabinet)",
     "birthDate": "1891-10-12",
     "deathDate": "1945-12-16",
-    "inaugurationAge": 50,
+    "inaugurationAge": 49,
     "deathAge": 54,
     "birthPlaceJa": "東京府（東京都千代田区）",
     "birthPlaceEn": "Tokyo",
@@ -3734,7 +3720,7 @@ export const japanPrimeMinisters: Leader[] = [
         "year": "1941",
         "titleJa": "帝国国策遂行要領決定・近衛内閣総辞職",
         "titleEn": "Wartime Resolution & Konoe Resignation",
-        "descriptionJa": "御前会議で「10月下旬までに日米交渉不成立なら開戦」を決定。首脳会談模索も東条陸相の反対で断念し辞任。",
+        "descriptionJa": "御前会議で「10月上旬までに日米交渉不成立なら開戦」を決定。首脳会談模索も東条陸相の反対で断念し辞任。",
         "descriptionEn": "Set deadline for war; resigned after failing to reach compromise between diplomacy and army hardliners."
       }
     ],
@@ -3763,8 +3749,8 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Tojo Hideki (Tojo Cabinet)",
     "birthDate": "1884-12-30",
     "deathDate": "1948-12-23",
-    "inaugurationAge": 57,
-    "deathAge": 64,
+    "inaugurationAge": 56,
+    "deathAge": 63,
     "birthPlaceJa": "東京府（東京都千代田区）",
     "birthPlaceEn": "Tokyo",
     "reignStart": "1941-10-18",
@@ -3858,7 +3844,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 41,
     "termDisplayJa": "第41代",
-    "termDisplayEn": "41th",
+    "termDisplayEn": "41st",
     "nameJa": "小磯 國昭",
     "nameRuby": "こいそ くにあき",
     "nameEn": "Koiso Kuniaki",
@@ -3904,7 +3890,7 @@ export const japanPrimeMinisters: Leader[] = [
         "titleEn": "Founding Supreme War Council & Clandestine Peace Initiatives",
         "descriptionJa": "陸海軍の対立を解消するため最高戦争指導会議を新設。繆斌（みょうひん）を通じた対中極秘和平交渉など終戦への模索を開始。",
         "descriptionEn": "Established the Supreme Council for the Direction of the War to unify military strategies, while initiating early covert peace feelers.",
-        "source": "小磯國昭『葛香禅録』"
+        "source": "小磯國昭『葛山鴻爪』"
       }
     ],
     "negativeAspects": [
@@ -3913,7 +3899,7 @@ export const japanPrimeMinisters: Leader[] = [
         "titleEn": "Institutionalization of Kamikaze Attacks & Botched Peace Talks",
         "descriptionJa": "戦局悪化に伴い神風特別攻撃隊による自爆攻撃を公認。繆斌（みょうひん）を通じた対中極秘和平工作も重光外相らの反対で迷走し挫折。",
         "descriptionEn": "Institutionalized suicidal kamikaze tactics as standard military operations; clandestine peace overtures collapsed due to bitter cabinet divisions.",
-        "source": "小磯國昭『葛香禅録』"
+        "source": "小磯國昭『葛山鴻爪』"
       }
     ],
     "keyEvents": [
@@ -3955,7 +3941,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 42,
     "termDisplayJa": "第42代",
-    "termDisplayEn": "42th",
+    "termDisplayEn": "42nd",
     "nameJa": "鈴木 貫太郎",
     "nameRuby": "すずき かんたろう",
     "nameEn": "Suzuki Kantaro",
@@ -4052,7 +4038,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 43,
     "termDisplayJa": "第43代",
-    "termDisplayEn": "43th",
+    "termDisplayEn": "43rd",
     "nameJa": "東久邇宮 稔彦王",
     "nameRuby": "ひがしくにのみや なるひこおう",
     "nameEn": "Higashikuni Naruhiko",
@@ -4061,8 +4047,8 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Higashikuni Naruhiko (Higashikuni Cabinet)",
     "birthDate": "1887-12-03",
     "deathDate": "1990-01-20",
-    "inaugurationAge": 58,
-    "deathAge": 103,
+    "inaugurationAge": 57,
+    "deathAge": 102,
     "birthPlaceJa": "京都府 京都市",
     "birthPlaceEn": "Kyoto",
     "reignStart": "1945-08-17",
@@ -4086,7 +4072,7 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryEn": "[Higashikuni Cabinet] Sole Imperial family member to serve as PM; completed peaceful disarmament of 7 million soldiers in 54 days.",
     "keyAchievementsJa": [
       "皇族の権威による国内外700万人日本軍将兵の完全無血武装解除",
-      "皇族首相として米戦艦ミズーリ号上で降伏文書に調印。軍部の暴発・徹底抗戦を完全に防ぎ、700万人の武装解除を平和的に完了。"
+      "皇族首相として重光葵外相らを全権に派遣し、米戦艦ミズーリ号上で降伏文書に調印。軍部の暴発・徹底抗戦を完全に防ぎ、700万人の武装解除を平和的に完了。"
     ],
     "keyAchievementsEn": [
       "Bloodless Disarmament of 7 Million Japanese Armed Forces",
@@ -4096,7 +4082,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "皇族の権威による国内外700万人日本軍将兵の完全無血武装解除",
         "titleEn": "Bloodless Disarmament of 7 Million Japanese Armed Forces",
-        "descriptionJa": "皇族首相として米戦艦ミズーリ号上で降伏文書に調印。軍部の暴発・徹底抗戦を完全に防ぎ、700万人の武装解除を平和的に完了。",
+        "descriptionJa": "皇族首相として重光葵外相らを全権に派遣し、米戦艦ミズーリ号上で降伏文書に調印。軍部の暴発・徹底抗戦を完全に防ぎ、700万人の武装解除を平和的に完了。",
         "descriptionEn": "Leveraged imperial prestige to enforce discipline, successfully completing the peaceful, bloodless disarmament of 7 million soldiers worldwide.",
         "source": "東久邇稔彦『一庶民の記録』"
       }
@@ -4159,7 +4145,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1872-09-13",
     "deathDate": "1951-03-10",
     "inaugurationAge": 73,
-    "deathAge": 79,
+    "deathAge": 78,
     "birthPlaceJa": "大阪府 門真市",
     "birthPlaceEn": "Kadoma, Osaka",
     "reignStart": "1945-10-09",
@@ -4248,7 +4234,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Yoshida Shigeru (1st Yoshida Cabinet)",
     "birthDate": "1878-09-22",
     "deathDate": "1967-10-20",
-    "inaugurationAge": 68,
+    "inaugurationAge": 67,
     "deathAge": 89,
     "birthPlaceJa": "東京府（東京都千代田区）",
     "birthPlaceEn": "Tokyo",
@@ -4257,7 +4243,7 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 367,
     "eraNameJa": "昭和",
     "eraNameEn": "Postwar Showa",
-    "partyOrFactionJa": "自由党総裁",
+    "partyOrFactionJa": "日本自由党総裁",
     "partyOrFactionEn": "Liberal Party",
     "physicalStats": {
       "heightCm": 155,
@@ -4300,14 +4286,7 @@ export const japanPrimeMinisters: Leader[] = [
     "keyEvents": [
       {
         "year": "1946",
-        "titleJa": "極東国際軍事裁判（東京裁判）開廷",
-        "titleEn": "Tokyo War Crimes Trials Convene",
-        "descriptionJa": "東条英機らA級戦犯容疑者28名に対する国際軍事法廷が開廷。",
-        "descriptionEn": "International Military Tribunal for the Far East began trials of wartime Japanese leadership."
-      },
-      {
-        "year": "1946",
-        "titleJa": "日本国憲法公布・第1次農地改革",
+        "titleJa": "日本国憲法公布・第2次農地改革",
         "titleEn": "Promulgation of Constitution of Japan",
         "descriptionJa": "国民主権・戦争放棄（第9条）・基本的人権の尊重を柱とする新憲法が11月3日公布。地主制解体へ。",
         "descriptionEn": "Promulgated new pacifist constitution establishing popular sovereignty and renouncing war; launched land reform."
@@ -4352,8 +4331,8 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Katayama Tetsu (Katayama Cabinet)",
     "birthDate": "1887-07-28",
     "deathDate": "1978-05-30",
-    "inaugurationAge": 60,
-    "deathAge": 91,
+    "inaugurationAge": 59,
+    "deathAge": 90,
     "birthPlaceJa": "和歌山県 田辺市",
     "birthPlaceEn": "Tanabe, Wakayama",
     "reignStart": "1947-05-24",
@@ -4396,7 +4375,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "炭鉱国家管理法を巡る政権内紛と連立崩壊",
         "titleEn": "Coal Mine Nationalization Crisis & Socialist Coalition Implosion",
-        "descriptionJa": "看板政策であった炭鉱国家管理法案を巡り連立を組む民主党や自党左派（鈴木茂三郎派）と泥沼の対立を起こし、社会党首班内閣はわずか8ヶ月で自壊。",
+        "descriptionJa": "看板政策であった炭鉱国家管理法案を巡り連立を組む民主党や自党左派（鈴木茂三郎派）と泥沼の対立を起こし、社会党首班内閣はわずか約9ヶ月半で総辞職。",
         "descriptionEn": "First Socialist prime minister saw his coalition torn apart by ideological feuds over state control of coal mines, collapsing after eight months.",
         "source": "片山哲『回顧と展望』"
       }
@@ -4411,17 +4390,17 @@ export const japanPrimeMinisters: Leader[] = [
       },
       {
         "year": "1947",
-        "titleJa": "独占禁止法・地方自治法・国家公務員法制定",
+        "titleJa": "独占禁止法・地方自治法・国家公務員法施行・国家公務員法制定",
         "titleEn": "Antimonopoly Law & Local Autonomy Act Enacted",
         "descriptionJa": "経済民主化と地方分権を確立する諸基本法を相次いで成立させる。",
         "descriptionEn": "Passed key democratic pillar legislation establishing fair trade and local autonomy."
       },
       {
         "year": "1948",
-        "titleJa": "炭鉱国家管理法を巡る内部分裂で退陣",
-        "titleEn": "Coal Mines State Control Dispute & Fall",
-        "descriptionJa": "重要基幹産業の炭鉱国管法案に与党内右派が反発し閣内不統一で総辞職。",
-        "descriptionEn": "Left-right split within coalition over state coal administration brought down government."
+        "titleJa": "補正予算案否決・社会党左右対立で総辞職",
+        "titleEn": "Cabinet Resignation over Supplementary Budget & Socialist Split",
+        "descriptionJa": "炭鉱国家管理法成立後、社会党左派が補正予算案を否決するなど党内対立が激化し、閣内不統一で総辞職。",
+        "descriptionEn": "Resigned after left-wing Socialists rejected the supplementary budget bill, exposing deep coalition fractures."
       }
     ],
     "sources": [
@@ -4449,8 +4428,8 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Ashida Hitoshi (Ashida Cabinet)",
     "birthDate": "1887-11-15",
     "deathDate": "1959-06-20",
-    "inaugurationAge": 61,
-    "deathAge": 72,
+    "inaugurationAge": 60,
+    "deathAge": 71,
     "birthPlaceJa": "京都府 福知山市",
     "birthPlaceEn": "Fukuchiyama, Kyoto",
     "reignStart": "1948-03-10",
@@ -4473,19 +4452,19 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryJa": "【芦田内閣】憲法第9条「芦田修正」で自衛権保持の解釈の道を開いた外交官首相。昭和電工事件で退陣。",
     "summaryEn": "[Ashida Cabinet] Drafted the 'Ashida Amendment' to Article 9 enabling self-defense forces; resigned in Showa Denko scandal.",
     "keyAchievementsJa": [
-      "憲法第9条「芦田修正」による自衛権確保と海上保安庁の創設",
-      "憲法9条2項に「前項の目的を達するため」の文言を挿入し将来の自衛権保持の法的余地を残す。海の警察・海上保安庁を創設。"
+      "外資導入による経済復興路線の推進と国家行政組織法制定",
+      "戦後復興へ向けた外資導入・経済五カ年計画を推進し、国家行政組織法や建設省設置など戦後行政機構の整備を進めた（なお1946年衆院委員長時代の憲法9条「芦田修正」でも著名）。"
     ],
     "keyAchievementsEn": [
-      "Ashida Amendment to Article 9 (Self-Defense Clause) & Japan Coast Guard",
-      "Crafted the vital 'Ashida Amendment' to Article 9 preserving national self-defense rights, and founded the modern Japan Coast Guard."
+      "Postwar Economic Recovery & National Government Organization Act",
+      "Promoted foreign capital inflows for economic recovery and enacted the National Government Organization Act (also noted for the 1946 Ashida Amendment to Article 9)."
     ],
     "positiveAspects": [
       {
-        "titleJa": "憲法第9条「芦田修正」による自衛権確保と海上保安庁の創設",
-        "titleEn": "Ashida Amendment to Article 9 (Self-Defense Clause) & Japan Coast Guard",
-        "descriptionJa": "憲法9条2項に「前項の目的を達するため」の文言を挿入し将来の自衛権保持の法的余地を残す。海の警察・海上保安庁を創設。",
-        "descriptionEn": "Crafted the vital 'Ashida Amendment' to Article 9 preserving national self-defense rights, and founded the modern Japan Coast Guard.",
+        "titleJa": "外資導入による経済復興路線の推進と国家行政組織法制定",
+        "titleEn": "Postwar Economic Recovery & National Government Organization Act",
+        "descriptionJa": "戦後復興へ向けた外資導入・経済五カ年計画を推進し、国家行政組織法や建設省設置など戦後行政機構の整備を進めた（なお1946年衆院委員長時代の憲法9条「芦田修正」でも著名）。",
+        "descriptionEn": "Promoted foreign capital inflows for economic recovery and enacted the National Government Organization Act (also noted for the 1946 Ashida Amendment to Article 9).",
         "source": "芦田均『芦田均日記』"
       }
     ],
@@ -4493,7 +4472,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "昭和電工疑獄事件（政財界巨額汚職）による首相自身の逮捕",
         "titleEn": "Showa Denko Bribery Scandal & Criminal Indictment of Prime Minister",
-        "descriptionJa": "復興金融金庫からの融資を巡り昭和電工から政界・官界への巨額贈賄が発覚。西尾末広副総理に続き芦田首相自身も逮捕され総辞職（後に無罪）。",
+        "descriptionJa": "復興金融金庫からの融資を巡り昭和電工から政界・官界への巨額贈賄が発覚。西尾末広前副総理らの逮捕を受けて総辞職に追い込まれ、辞任後に芦田自身も逮捕された（後に無罪）。",
         "descriptionEn": "Government collapsed when massive reconstruction loan kickbacks were exposed, leading to the arrest of Vice Premier Nishio and Ashida himself (later acquitted).",
         "source": "芦田均『芦田均日記』"
       }
@@ -4548,7 +4527,7 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 124,
     "eraNameJa": "昭和",
     "eraNameEn": "Postwar Showa",
-    "partyOrFactionJa": "自由党総裁",
+    "partyOrFactionJa": "民主自由党総裁",
     "partyOrFactionEn": "Liberal Party",
     "physicalStats": {
       "heightCm": 155,
@@ -4563,45 +4542,45 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryJa": "【第2次吉田内閣】サンフランシスコ平和条約と日米安保条約に調印し主権回復を達成。吉田ドクトリンを確立。",
     "summaryEn": "[2nd Yoshida Cabinet] Postwar giant who signed the San Francisco Peace Treaty and US-Japan Security Treaty.",
     "keyAchievementsJa": [
-      "経済安定九原則の実施と単一為替レート（1ドル360円）の設定",
-      "ドッジ・ラインの緊縮財政と単一為替レートを設定し、戦後ハイパーインフレを電撃収拾して国際貿易復帰への土台を完成させた。"
+      "経済安定九原則の受諾と第24回総選挙での単独過半数獲得",
+      "GHQの「経済安定九原則」を受諾してインフレ収束への道筋をつけ、少数与党の解散（馴れ合い解散）後の総選挙で民主自由党が戦後初の単独過半数を獲得した。"
     ],
     "keyAchievementsEn": [
-      "Economic Stabilization Program & 360-Yen Exchange Rate Anchor",
-      "Stabilized runaway inflation under the Dodge Line fiscal austerity and fixed the 360-yen dollar exchange rate, anchoring export recovery."
+      "Acceptance of Nine Economic Stabilization Principles & 1949 Landslide",
+      "Accepted GHQ's Nine Economic Stabilization Principles to curb inflation and led the Democratic Liberal Party to the first postwar single-party majority."
     ],
     "positiveAspects": [
       {
-        "titleJa": "経済安定九原則の実施と単一為替レート（1ドル360円）の設定",
-        "titleEn": "Economic Stabilization Program & 360-Yen Exchange Rate Anchor",
-        "descriptionJa": "ドッジ・ラインの緊縮財政と単一為替レートを設定し、戦後ハイパーインフレを電撃収拾して国際貿易復帰への土台を完成させた。",
-        "descriptionEn": "Stabilized runaway inflation under the Dodge Line fiscal austerity and fixed the 360-yen dollar exchange rate, anchoring export recovery.",
+        "titleJa": "経済安定九原則の受諾と第24回総選挙での単独過半数獲得",
+        "titleEn": "Acceptance of Nine Economic Stabilization Principles & 1949 Landslide",
+        "descriptionJa": "GHQの「経済安定九原則」を受諾してインフレ収束への道筋をつけ、少数与党の解散（馴れ合い解散）後の総選挙で民主自由党が戦後初の単独過半数を獲得した。",
+        "descriptionEn": "Accepted GHQ's Nine Economic Stabilization Principles to curb inflation and led the Democratic Liberal Party to the first postwar single-party majority.",
         "source": "中村隆英『昭和恐慌と経済政策』"
       }
     ],
     "negativeAspects": [
       {
-        "titleJa": "ドッジ・ラインによるデフレ不況と国鉄三大怪事件",
-        "titleEn": "Dodge Line Deflation Shock & Unsolved Railway Mysteries",
-        "descriptionJa": "米国のドッジ・ライン緊縮財政を忠実に実行し首切り・企業倒産が急増（安定恐慌）。国鉄人員整理の最中に下山・三鷹・松川事件が続発し社会不安が頂点に。",
-        "descriptionEn": "Severe fiscal austerity under the Dodge Line triggered mass layoffs, coinciding with eerie unsolved train disasters (Shimoyama, Mitaka, Matsukawa cases).",
+        "titleJa": "少数与党下での国会混乱と公務員争議権制限（国家公務員法改正）",
+        "titleEn": "Minority Government Turmoil & Restrictions on Public Sector Strikes",
+        "descriptionJa": "発足当初は少数与党であったため国会運営が難航し、泉山三六蔵相の泥酔事件なども発生。GHQ指令に基づき国家公務員の争議権を制限する法改正を行った。",
+        "descriptionEn": "Faced severe parliamentary friction as a minority cabinet and enacted civil service revisions restricting public-sector labor strikes under GHQ directives.",
         "source": "中村隆英『昭和恐慌と経済政策』"
       }
     ],
     "keyEvents": [
       {
         "year": "1948",
-        "titleJa": "第2次吉田内閣発足・馴れ合い解散",
-        "titleEn": "2nd Yoshida Cabinet & Collusive Dissolution",
-        "descriptionJa": "民主自由党単独内閣として発足。野党と協議の上で衆議院を早期解散。",
-        "descriptionEn": "Formed conservative cabinet; coordinated parliamentary dissolution with opposition."
+        "titleJa": "国家公務員法改正・経済安定九原則指令",
+        "titleEn": "Civil Service Act Revision & Nine Economic Stabilization Principles",
+        "descriptionJa": "公務員の争議権を制限する改正法を成立させ、12月にGHQから経済安定九原則の指令を受諾。",
+        "descriptionEn": "Revised the National Public Service Act and received GHQ's Nine Economic Stabilization Principles in December."
       },
       {
         "year": "1949",
-        "titleJa": "ドッジ・ライン発表（単一為替レート 1ドル=360円）",
-        "titleEn": "Dodge Line Stabilization (1 USD = 360 JPY)",
-        "descriptionJa": "米特使ドッジによる超均衡予算・復興金融金庫融資停止・単一為替レート設定によるインフレ収束。",
-        "descriptionEn": "Imposed strict fiscal austerity and fixed exchange rate at 360 yen to halt post-war hyperinflation."
+        "titleJa": "第24回衆院選で民主自由党が単独過半数獲得",
+        "titleEn": "1949 General Election Single-Party Majority",
+        "descriptionJa": "馴れ合い解散による総選挙で264議席を獲得し、長期安定政権（第3次吉田内閣）の基盤を確立。",
+        "descriptionEn": "Won 264 seats in the January general election, laying the foundation for long-term political stability."
       }
     ],
     "sources": [
@@ -4629,7 +4608,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Yoshida Shigeru (3rd Yoshida Cabinet)",
     "birthDate": "1878-09-22",
     "deathDate": "1967-10-20",
-    "inaugurationAge": 71,
+    "inaugurationAge": 70,
     "deathAge": 89,
     "birthPlaceJa": "東京府（東京都千代田区）",
     "birthPlaceEn": "Tokyo",
@@ -4692,6 +4671,27 @@ export const japanPrimeMinisters: Leader[] = [
         "titleEn": "Hideki Yukawa Wins Nobel Prize in Physics",
         "descriptionJa": "中間子理論の功績により日本人初のノーベル賞を受賞。敗戦に打ちひしがれた国民に勇気を与える。",
         "descriptionEn": "Awarded Japan's first Nobel Prize for meson theory, restoring national scientific pride."
+      },
+      {
+        "year": "1950",
+        "titleJa": "朝鮮戦争勃発・警察予備隊創設",
+        "titleEn": "Korean War Outbreak & National Police Reserve",
+        "descriptionJa": "朝鮮戦争の特需景気で日本経済が急回復。GHQ指令により自衛隊の前身となる警察予備隊を創設。",
+        "descriptionEn": "Korean War procurement sparked rapid economic recovery; established the National Police Reserve under GHQ directive."
+      },
+      {
+        "year": "1951",
+        "titleJa": "サンフランシスコ平和条約・日米安全保障条約調印",
+        "titleEn": "San Francisco Peace Treaty & US-Japan Security Treaty",
+        "descriptionJa": "48カ国と講和条約を調印し国際社会への復帰を決定。同時に日米安保条約に単独署名。",
+        "descriptionEn": "Signed the San Francisco Peace Treaty with 48 nations alongside the US-Japan Security Treaty."
+      },
+      {
+        "year": "1952",
+        "titleJa": "日本の主権回復・保安庁発足",
+        "titleEn": "Restoration of Sovereignty & National Safety Agency",
+        "descriptionJa": "4月28日に平和条約が発効し約7年間の占領が終結。破壊活動防止法制定・保安庁発足。",
+        "descriptionEn": "Peace treaty took effect on April 28, ending Allied occupation; established the National Safety Agency."
       }
     ],
     "sources": [
@@ -4743,52 +4743,45 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryJa": "【第4次吉田内閣】サンフランシスコ平和条約と日米安保条約に調印し主権回復を達成。吉田ドクトリンを確立。",
     "summaryEn": "[4th Yoshida Cabinet] Postwar giant who signed the San Francisco Peace Treaty and US-Japan Security Treaty.",
     "keyAchievementsJa": [
-      "主権回復（1952年4月28日）と保安庁（防衛庁前身）の発足",
-      "平和条約発効により日本の独立を完全回復。警察予備隊を保安隊・海上警備隊へ改編し保安庁を発足させ防衛体制を拡充。"
+      "主権回復後初の総選挙を経た独立日本体制の始動と日米友好通商航海条約調印",
+      "占領終結後初の総選挙で勝利し発足。日米友好通商航海条約の調印や戦後初のテレビ本放送開始など、独立国としての経済・社会基盤を整えた。"
     ],
     "keyAchievementsEn": [
-      "Formal Return of Independence & Founding of National Safety Agency",
-      "Officially celebrated the return of full sovereignty on April 28, 1952, and reorganized defense forces under the National Safety Agency."
+      "Post-Occupation Governance & US-Japan Treaty of Friendship, Commerce and Navigation",
+      "Launched the first cabinet formed after sovereignty restoration, signing the US-Japan Commerce Treaty and overseeing the start of Japanese television broadcasting."
     ],
     "positiveAspects": [
       {
-        "titleJa": "主権回復（1952年4月28日）と保安庁（防衛庁前身）の発足",
-        "titleEn": "Formal Return of Independence & Founding of National Safety Agency",
-        "descriptionJa": "平和条約発効により日本の独立を完全回復。警察予備隊を保安隊・海上警備隊へ改編し保安庁を発足させ防衛体制を拡充。",
-        "descriptionEn": "Officially celebrated the return of full sovereignty on April 28, 1952, and reorganized defense forces under the National Safety Agency.",
+        "titleJa": "主権回復後初の総選挙を経た独立日本体制の始動と日米友好通商航海条約調印",
+        "titleEn": "Post-Occupation Governance & US-Japan Treaty of Friendship, Commerce and Navigation",
+        "descriptionJa": "占領終結後初の総選挙で勝利し発足。日米友好通商航海条約の調印や戦後初のテレビ本放送開始など、独立国としての経済・社会基盤を整えた。",
+        "descriptionEn": "Launched the first cabinet formed after sovereignty restoration, signing the US-Japan Commerce Treaty and overseeing the start of Japanese television broadcasting.",
         "source": "豊下楢彦『安保条約の成立』"
       }
     ],
     "negativeAspects": [
       {
-        "titleJa": "破壊活動防止法制定と「血のメーデー事件」の騒乱",
-        "titleEn": "Subversive Activities Prevention Act & Bloody May Day Riots",
-        "descriptionJa": "主権回復直後に左翼暴動を取り締まる破防法を制定。皇居前広場でデモ隊と警官隊が武力衝突し死傷者を出した「血のメーデー事件」が発生した。",
-        "descriptionEn": "Enacted controversial anti-subversion legislation amid intense public unrest, culminating in violent clashes at the Imperial Palace on Bloody May Day.",
+        "titleJa": "自由党内の鳩山派対立と「バカヤロー解散」",
+        "titleEn": "Liberal Party Factionalism & \"Bakayaro Dissolution\"",
+        "descriptionJa": "公職追放解除組（鳩山一郎派）との党内抗争が激化。衆院予算委で西村栄一議員に「バカヤロー」と発言したことから内閣不信任案が可決され解散に追い込まれた。",
+        "descriptionEn": "Fierce rivalry with Ichiro Hatoyama's faction culminated in the \"Bakayaro\" outburst in the Diet, triggering a no-confidence vote and snap dissolution.",
         "source": "豊下楢彦『安保条約の成立』"
       }
     ],
     "keyEvents": [
       {
-        "year": "1950",
-        "titleJa": "朝鮮戦争勃発・警察予備隊創設",
-        "titleEn": "Korean War Outbreak & National Police Reserve",
-        "descriptionJa": "北朝鮮軍の韓国侵攻で朝鮮戦争勃発。マッカーサー指令で警察予備隊（自衛隊の前身）7万5000名を新設。",
-        "descriptionEn": "Korean War erupted; MacArthur ordered creation of 75,000-man Police Reserve (embryo of JSDF)."
+        "year": "1952",
+        "titleJa": "第4次吉田内閣発足・池田勇人通産相不信任可決",
+        "titleEn": "4th Yoshida Cabinet & No-Confidence Motion Against Ikeda",
+        "descriptionJa": "独立後初の総選挙を経て発足するも、自由党内鳩山派の欠席戦術により池田通産相の不信任案が可決。",
+        "descriptionEn": "Formed after the first post-occupation election, but suffered factional rebellion inside the Liberal Party."
       },
       {
-        "year": "1950",
-        "titleJa": "朝鮮特需・レッドパージ",
-        "titleEn": "Korean War Procurement Boom & Red Purge",
-        "descriptionJa": "米軍の物資調達（特需）により日本経済が奇跡的急回復。共産党員1万人以上の公職追放を断行。",
-        "descriptionEn": "War procurement ignited economic recovery; purged over 10,000 communist workers from public posts."
-      },
-      {
-        "year": "1951",
-        "titleJa": "サンフランシスコ平和条約 & 日米安保条約調印",
-        "titleEn": "San Francisco Peace Treaty & US-Japan Security Treaty",
-        "descriptionJa": "世界48カ国と平和条約を締結し日本の主権回復と国際社会復帰を達成。米軍駐留を認める旧安保条約に調印。",
-        "descriptionEn": "Signed peace treaty restoring national sovereignty and security treaty establishing US alliance."
+        "year": "1953",
+        "titleJa": "NHKテレビ本放送開始・バカヤロー解散",
+        "titleEn": "Launch of TV Broadcasting & \"Bakayaro Dissolution\"",
+        "descriptionJa": "2月にNHKテレビ本放送開始。3月14日に吉田首相の失言から内閣不信任案が可決され衆議院を解散。",
+        "descriptionEn": "NHK launched television broadcasts in February; a Diet outburst triggered the \"Bakayaro Dissolution\" on March 14."
       }
     ],
     "sources": [
@@ -4807,7 +4800,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 51,
     "termDisplayJa": "第51代",
-    "termDisplayEn": "51th",
+    "termDisplayEn": "51st",
     "nameJa": "吉田 茂",
     "nameRuby": "よしだ しげる",
     "nameEn": "Yoshida Shigeru",
@@ -4816,7 +4809,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Yoshida Shigeru (5th Yoshida Cabinet)",
     "birthDate": "1878-09-22",
     "deathDate": "1967-10-20",
-    "inaugurationAge": 75,
+    "inaugurationAge": 74,
     "deathAge": 89,
     "birthPlaceJa": "東京府（東京都千代田区）",
     "birthPlaceEn": "Tokyo",
@@ -4858,34 +4851,27 @@ export const japanPrimeMinisters: Leader[] = [
     ],
     "negativeAspects": [
       {
-        "titleJa": "「バカヤロー解散」と造船疑獄における法相指揮権発動",
+        "titleJa": "造船疑獄での指揮権発動とワンマン長期政権の終焉",
         "titleEn": "'Bakayaro' Dissolution & Justice Minister's Veto of Politician Arrest",
-        "descriptionJa": "国会質問に対し「バカヤロー」と暴言を吐いて議会解散。さらに造船疑獄で佐藤栄作幹事長の逮捕を犬養法相の指揮権発動で阻止し世論の猛反発を浴びた。",
-        "descriptionEn": "Cursed out an opposition member leading to the 'Fool Dissolution'; then blocked the criminal arrest of LDP Secretary-General Sato via ministerial veto.",
+        "descriptionJa": "自由党佐藤栄作幹事長への逮捕許諾請求に対し犬養健法相に指揮権を発動させ世論が激怒。反吉田勢力が日本民主党を結成し総辞職に追い込まれた。",
+        "descriptionEn": "Cursed out an opposition member leading to the 'Fool Dissolution'; then blocked the criminal arrest of Liberal Party Secretary-General Sato via ministerial veto.",
         "source": "岡義武『近代日本の政治家』"
       }
     ],
     "keyEvents": [
       {
-        "year": "1952",
-        "titleJa": "主権回復・平和条約発効・血のメーデー事件",
-        "titleEn": "Restoration of Sovereignty & \"Bloody May Day\"",
-        "descriptionJa": "4月28日平和条約が発効しGHQ占領終結。皇居前広場で警察とデモ隊が衝突（死者2名・負傷者数百名）。",
-        "descriptionEn": "San Francisco treaty took effect, ending 7-year occupation; violent clashes erupted on Bloody May Day."
-      },
-      {
         "year": "1953",
-        "titleJa": "テレビ本放送開始・バカヤロー解散",
-        "titleEn": "TV Broadcasting Begins & \"Bakayaro\" Dissolution",
-        "descriptionJa": "NHKテレビ本放送開始。国会答弁で右派社会党西村栄一に「バカヤロー」とつぶやき解散に発展。",
-        "descriptionEn": "First regular TV broadcast launched; heated Diet floor remark triggered snap general election."
+        "titleJa": "奄美群島返還協定調印・スト規制法成立",
+        "titleEn": "Amami Islands Reversion & Strike Regulation Act",
+        "descriptionJa": "12月に米国から奄美群島の施政権返還を実現。電気・石炭産業の争議を制限するスト規制法を成立。",
+        "descriptionEn": "Secured reversion of the Amami Islands from the US in December and passed the Strike Regulation Act."
       },
       {
         "year": "1954",
-        "titleJa": "第五福竜丸被爆事件・自衛隊創設・造船疑獄",
-        "titleEn": "Lucky Dragon No. 5 Bikini Fall-Out & JSDF Founded",
-        "descriptionJa": "ビキニ環礁水爆実験でマグロ漁船被爆。防衛庁設置法・自衛隊法成立。造船疑獄で政権退陣。",
-        "descriptionEn": "Fishermen irradiated in US H-bomb test; created modern Self-Defense Forces; fell over shipbuilding scandal."
+        "titleJa": "MSA協定調印・自衛隊発足・造船疑獄と総辞職",
+        "titleEn": "MSA Agreement, Launch of JSDF & Shipbuilding Scandal",
+        "descriptionJa": "日米相互防衛援助協定（MSA）を結び7月に自衛隊を発足。一方、造船疑獄での指揮権発動により求心力を失い12月に総辞職。",
+        "descriptionEn": "Signed the MSA Agreement and established the Self-Defense Forces in July; resigned in December following the Shipbuilding Scandal."
       }
     ],
     "sources": [
@@ -4904,7 +4890,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 52,
     "termDisplayJa": "第52代",
-    "termDisplayEn": "52th",
+    "termDisplayEn": "52nd",
     "nameJa": "鳩山 一郎",
     "nameRuby": "はとやま いちろう",
     "nameEn": "Hatoyama Ichiro",
@@ -4922,8 +4908,8 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 99,
     "eraNameJa": "昭和",
     "eraNameEn": "Showa Era",
-    "partyOrFactionJa": "自民党初代総裁",
-    "partyOrFactionEn": "LDP (1st President)",
+    "partyOrFactionJa": "日本民主党総裁",
+    "partyOrFactionEn": "Japan Democratic Party (President)",
     "physicalStats": {
       "heightCm": 166,
       "heightNoteJa": "公式・公的身体記録に基づく（166cm）",
@@ -4969,13 +4955,6 @@ export const japanPrimeMinisters: Leader[] = [
         "titleEn": "Japan Democratic Party Founded & 1st Hatoyama Cabinet",
         "descriptionJa": "吉田ワンマン体制を批判する反吉田勢力が結集し民主党を結成。首相指名を受け組閣。",
         "descriptionEn": "Anti-Yoshida conservative coalition formed Democratic Party and captured premiership."
-      },
-      {
-        "year": "1955",
-        "titleJa": "左右社会党の再統一",
-        "titleEn": "Reunification of Japan Socialist Party",
-        "descriptionJa": "サンフランシスコ講和を巡り分裂していた左派・右派社会党が合同し統一社会党を結成。",
-        "descriptionEn": "Left and Right Socialist parties reunited into a single potent parliamentary opposition bloc."
       }
     ],
     "sources": [
@@ -4994,7 +4973,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 53,
     "termDisplayJa": "第53代",
-    "termDisplayEn": "53th",
+    "termDisplayEn": "53rd",
     "nameJa": "鳩山 一郎",
     "nameRuby": "はとやま いちろう",
     "nameEn": "Hatoyama Ichiro",
@@ -5012,8 +4991,8 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 248,
     "eraNameJa": "昭和",
     "eraNameEn": "Showa Era",
-    "partyOrFactionJa": "自民党初代総裁",
-    "partyOrFactionEn": "LDP (1st President)",
+    "partyOrFactionJa": "日本民主党（のち自由民主党）",
+    "partyOrFactionEn": "Japan Democratic Party / LDP",
     "physicalStats": {
       "heightCm": 166,
       "heightNoteJa": "公式・公的身体記録に基づく（166cm）",
@@ -5045,10 +5024,10 @@ export const japanPrimeMinisters: Leader[] = [
     ],
     "negativeAspects": [
       {
-        "titleJa": "公立学校教科書統制と中央教育審議会による教育介入",
-        "titleEn": "Curriculum Censorship & Polarizing Education Overhauls",
-        "descriptionJa": "教科書の国家検定強化や教育委員会の公選制廃止（任命制化）を強行し、日本教職員組合（日教組）や教育界との全面対立を招いた。",
-        "descriptionEn": "Abolished direct election of local school boards and clamped down on textbook approvals, sparking decades of bitter conflict with teacher unions.",
+        "titleJa": "改憲・再軍備路線の推進と保革対立の激化",
+        "titleEn": "Constitutional Revision Push & Deepening Ideological Polarization",
+        "descriptionJa": "自主憲法制定と再軍備を掲げたことで革新勢力との対立が激化し、55年体制下の激しい保革対立構造を生み出した。",
+        "descriptionEn": "Advocacy for constitutional revision and rearmament intensified clashes with progressive parties, entrenching the 1955 System polarization.",
         "source": "読売新聞政治部『保守合同』"
       }
     ],
@@ -5117,7 +5096,7 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryJa": "【第3次鳩山一郎内閣（自民党結党・国連加盟）】保守合同で自民党を結党し初代総裁に就任。日ソ共同宣言調印と国連加盟を実現。",
     "summaryEn": "[3rd Hatoyama Ichiro Cabinet] Formed the Liberal Democratic Party and restored diplomatic ties with the USSR, securing UN entry.",
     "keyAchievementsJa": [
-      "日ソ共同宣言調印（国法国交回復）と国際連合への全会一致加盟達成",
+      "日ソ共同宣言調印（国交回復）と国際連合への全会一致加盟達成",
       "モスクワを訪問し日ソ共同宣言に調印して国交を回復。ソ連の支持を得て1956年12月18日、国際連合への全会一致加盟・国際社会復帰を果たした。"
     ],
     "keyAchievementsEn": [
@@ -5137,7 +5116,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "日ソ共同宣言における北方領土四島返還の先送り",
         "titleEn": "Deferral of Northern Territories Sovereignty in Joint Declaration",
-        "descriptionJa": "国法国交回復と国連加盟を優先したため、北方領土（択捉・国後・色丹・歯舞）の完全返還問題を平和条約締結まで先送りする形となった。",
+        "descriptionJa": "国交回復と国連加盟を優先したため、北方領土（択捉・国後・色丹・歯舞）の完全返還問題を平和条約締結まで先送りする形となった。",
         "descriptionEn": "Restored Soviet ties and gained UN entry by deferring the contentious return of the four disputed Northern Territories.",
         "source": "和田春樹『北方領土問題』"
       }
@@ -5147,7 +5126,7 @@ export const japanPrimeMinisters: Leader[] = [
         "year": "1956",
         "titleJa": "日ソ共同宣言調印（国交回復・北方領土交渉）",
         "titleEn": "Soviet-Japanese Joint Declaration Signed",
-        "descriptionJa": "鳩山自らモスクワを訪問しフルシチョフと調印。戦争状態を終結させ外交関係を回復。シベリア抑留者帰還実現。",
+        "descriptionJa": "鳩山自らモスクワを訪問しブルガーニン首相らと調印。戦争状態を終結させ外交関係を回復。シベリア抑留者帰還実現。",
         "descriptionEn": "PM Hatoyama visited Moscow to sign joint declaration ending state of war and repatriating POWs."
       },
       {
@@ -5191,7 +5170,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1884-09-25",
     "deathDate": "1973-04-25",
     "inaugurationAge": 72,
-    "deathAge": 89,
+    "deathAge": 88,
     "birthPlaceJa": "東京府（東京都港区）",
     "birthPlaceEn": "Tokyo",
     "reignStart": "1956-12-23",
@@ -5280,8 +5259,8 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Kishi Nobusuke (1st Kishi Cabinet)",
     "birthDate": "1896-11-13",
     "deathDate": "1987-08-07",
-    "inaugurationAge": 61,
-    "deathAge": 91,
+    "inaugurationAge": 60,
+    "deathAge": 90,
     "birthPlaceJa": "山口県 田布施町",
     "birthPlaceEn": "Tabuse, Yamaguchi",
     "reignStart": "1957-02-25",
@@ -5305,7 +5284,7 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryEn": "[1st Kishi Cabinet] Reformed the US-Japan Security Treaty into mutual defense pact amidst 1960 Anpo Protests.",
     "keyAchievementsJa": [
       "対米安保改定交渉の開始と東南アジア諸国との賠償協定・経済協力妥結",
-      "アイゼンハワー大統領と会談し安保条約の対等改定交渉を正式開始。ビルマ・フィリピン・インドネシアと賠償協定を結びアジア外交を再開。"
+      "アイゼンハワー大統領と会談し安保条約の対等改定交渉を正式開始。インドネシアと平和条約・賠償協定を結びアジア外交を再開。"
     ],
     "keyAchievementsEn": [
       "Launch of US Security Treaty Revision Talks & Southeast Asian Reparations",
@@ -5315,17 +5294,17 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "対米安保改定交渉の開始と東南アジア諸国との賠償協定・経済協力妥結",
         "titleEn": "Launch of US Security Treaty Revision Talks & Southeast Asian Reparations",
-        "descriptionJa": "アイゼンハワー大統領と会談し安保条約の対等改定交渉を正式開始。ビルマ・フィリピン・インドネシアと賠償協定を結びアジア外交を再開。",
+        "descriptionJa": "アイゼンハワー大統領と会談し安保条約の対等改定交渉を正式開始。インドネシアと平和条約・賠償協定を結びアジア外交を再開。",
         "descriptionEn": "Initiated landmark bilateral talks to make the US Security Treaty mutual and equal, and concluded war reparation treaties across Southeast Asia.",
         "source": "原彬久『岸信介 権力の政治家』"
       }
     ],
     "negativeAspects": [
       {
-        "titleJa": "警職法（警察官職務執行法）改正案の強行採決挫折",
-        "titleEn": "Failed Police Duties Bill & Fear of Police State Revival",
-        "descriptionJa": "警察官の職務権限を大幅拡大する警職法改正を企図したが、「警察国家の復活」「デートもできない警職法」と国民的大反対運動が巻き起こり廃案。",
-        "descriptionEn": "Attempted to broaden police interrogation powers, provoking massive nationwide strikes over fears of a return to prewar authoritarianism.",
+        "titleJa": "戦前経歴への批判と日米安保改定路線を巡る対立",
+        "titleEn": "Criticism of Wartime Past & Rising Tensions over Security Treaty Revision",
+        "descriptionJa": "東條内閣商工大臣・A級戦犯容疑者という経歴に加え、憲法改正や日米安保改定を志向するタカ派姿勢に対し野党・労組の強い警戒と反発を招いた。",
+        "descriptionEn": "His wartime cabinet background and hawkish push toward security treaty revision drew strong opposition from progressive parties and labor unions.",
         "source": "原彬久『岸信介 権力の政治家』"
       }
     ],
@@ -5370,8 +5349,8 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Kishi Nobusuke (2nd Kishi Cabinet)",
     "birthDate": "1896-11-13",
     "deathDate": "1987-08-07",
-    "inaugurationAge": 62,
-    "deathAge": 91,
+    "inaugurationAge": 61,
+    "deathAge": 90,
     "birthPlaceJa": "山口県 田布施町",
     "birthPlaceEn": "Tabuse, Yamaguchi",
     "reignStart": "1958-06-12",
@@ -5474,15 +5453,15 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Ikeda Hayato (1st Ikeda Cabinet)",
     "birthDate": "1899-12-03",
     "deathDate": "1965-08-13",
-    "inaugurationAge": 61,
-    "deathAge": 66,
+    "inaugurationAge": 60,
+    "deathAge": 65,
     "birthPlaceJa": "広島県 竹原市",
     "birthPlaceEn": "Takehara, Hiroshima",
     "reignStart": "1960-07-19",
     "reignEnd": "1960-12-08",
     "reignDays": 142,
     "eraNameJa": "昭和",
-    "eraNameEn": "High Growth Era",
+    "eraNameEn": "Showa Era",
     "partyOrFactionJa": "自民党（宏池会）",
     "partyOrFactionEn": "LDP (Kōchikai)",
     "physicalStats": {
@@ -5565,14 +5544,14 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1899-12-03",
     "deathDate": "1965-08-13",
     "inaugurationAge": 61,
-    "deathAge": 66,
+    "deathAge": 65,
     "birthPlaceJa": "広島県 竹原市",
     "birthPlaceEn": "Takehara, Hiroshima",
     "reignStart": "1960-12-08",
     "reignEnd": "1963-12-09",
     "reignDays": 1096,
     "eraNameJa": "昭和",
-    "eraNameEn": "High Growth Era",
+    "eraNameEn": "Showa Era",
     "partyOrFactionJa": "自民党（宏池会）",
     "partyOrFactionEn": "LDP (Kōchikai)",
     "physicalStats": {
@@ -5589,7 +5568,7 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryEn": "[2nd Ikeda Cabinet] Father of the Japanese Economic Miracle who championed the Income Doubling Plan and hosted 1964 Tokyo Olympics.",
     "keyAchievementsJa": [
       "実質経済成長率10%超の爆発的工業化とOECD（先進国クラブ）正式加盟",
-      "重化学工業化と輸出拡大で目標を前倒し達成。1964年4月、西側先進国の証であるOECD（経済協力開発機構）への正式加盟を果たした。"
+      "重化学工業化と輸出拡大で目標を前倒し達成。1963年のOECD加盟招請受諾・IMF8条国移行準備を進め、西側先進国入りと開放経済体制への道筋をつけた（正式加盟は第3次内閣期の1964年4月）。"
     ],
     "keyAchievementsEn": [
       "10%+ Double-Digit GDP Growth & Gaining OECD Full Membership",
@@ -5599,7 +5578,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "実質経済成長率10%超の爆発的工業化とOECD（先進国クラブ）正式加盟",
         "titleEn": "10%+ Double-Digit GDP Growth & Gaining OECD Full Membership",
-        "descriptionJa": "重化学工業化と輸出拡大で目標を前倒し達成。1964年4月、西側先進国の証であるOECD（経済協力開発機構）への正式加盟を果たした。",
+        "descriptionJa": "重化学工業化と輸出拡大で目標を前倒し達成。1963年のOECD加盟招請受諾・IMF8条国移行準備を進め、西側先進国入りと開放経済体制への道筋をつけた（正式加盟は第3次内閣期の1964年4月）。",
         "descriptionEn": "Supercharged economic expansion, achieving over 10% annual GDP growth and earning Japan entry into the exclusive OECD group of developed nations.",
         "source": "宮崎勇『日本経済図説』"
       }
@@ -5662,14 +5641,14 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1899-12-03",
     "deathDate": "1965-08-13",
     "inaugurationAge": 64,
-    "deathAge": 66,
+    "deathAge": 65,
     "birthPlaceJa": "広島県 竹原市",
     "birthPlaceEn": "Takehara, Hiroshima",
     "reignStart": "1963-12-09",
     "reignEnd": "1964-11-09",
     "reignDays": 336,
     "eraNameJa": "昭和",
-    "eraNameEn": "High Growth Era",
+    "eraNameEn": "Showa Era",
     "partyOrFactionJa": "自民党（宏池会）",
     "partyOrFactionEn": "LDP (Kōchikai)",
     "physicalStats": {
@@ -5749,7 +5728,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 61,
     "termDisplayJa": "第61代",
-    "termDisplayEn": "61th",
+    "termDisplayEn": "61st",
     "nameJa": "佐藤 栄作",
     "nameRuby": "さとう えいさく",
     "nameEn": "Sato Eisaku",
@@ -5779,11 +5758,11 @@ export const japanPrimeMinisters: Leader[] = [
       "weightNoteEn": "Documented approx. 66 kg in official records",
       "weightSource": "国会要覧・公的アーカイブ"
     },
-    "summaryJa": "【第1次佐藤内閣】沖縄返還を成し遂げ、非核三原則を提唱してアジア人初のノーベル平和賞を受賞。",
+    "summaryJa": "【第1次佐藤内閣】沖縄返還を成し遂げ、非核三原則を提唱して日本人初のノーベル平和賞を受賞。",
     "summaryEn": "[1st Sato Eisaku Cabinet] Negotiated the reversion of Okinawa and established Three Non-Nuclear Principles, winning Nobel Peace Prize.",
     "keyAchievementsJa": [
       "日韓基本条約締結（日韓国交正常化）と小笠原諸島返還協定締結",
-      "14年間に及ぶ難航交渉を経て日韓基本条約に調印し国交正常化を達成。1968年には小笠原諸島の施政権返還協定を結び祖国復帰を実現。"
+      "14年間に及ぶ難航交渉を経て日韓基本条約に調印し国交正常化を達成。日韓基本条約を締結するとともに、戦後首相として初の沖縄訪問を果たし領土返還交渉を始動した。"
     ],
     "keyAchievementsEn": [
       "Japan-Korea Normalization Treaty & Ogasawara Islands Reversion",
@@ -5793,7 +5772,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "日韓基本条約締結（日韓国交正常化）と小笠原諸島返還協定締結",
         "titleEn": "Japan-Korea Normalization Treaty & Ogasawara Islands Reversion",
-        "descriptionJa": "14年間に及ぶ難航交渉を経て日韓基本条約に調印し国交正常化を達成。1968年には小笠原諸島の施政権返還協定を結び祖国復帰を実現。",
+        "descriptionJa": "14年間に及ぶ難航交渉を経て日韓基本条約に調印し国交正常化を達成。日韓基本条約を締結するとともに、戦後首相として初の沖縄訪問を果たし領土返還交渉を始動した。",
         "descriptionEn": "Normalized diplomatic relations with South Korea after 14 years of deadlock and secured the peaceful reversion of the Bonin (Ogasawara) Islands.",
         "source": "吉澤文寿『日韓会談の政治力学』"
       }
@@ -5853,7 +5832,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 62,
     "termDisplayJa": "第62代",
-    "termDisplayEn": "62th",
+    "termDisplayEn": "62nd",
     "nameJa": "佐藤 栄作",
     "nameRuby": "さとう えいさく",
     "nameEn": "Sato Eisaku",
@@ -5862,7 +5841,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Sato Eisaku (2nd Sato Eisaku Cabinet)",
     "birthDate": "1901-03-27",
     "deathDate": "1975-06-03",
-    "inaugurationAge": 66,
+    "inaugurationAge": 65,
     "deathAge": 74,
     "birthPlaceJa": "山口県 田布施町",
     "birthPlaceEn": "Tabuse, Yamaguchi",
@@ -5883,7 +5862,7 @@ export const japanPrimeMinisters: Leader[] = [
       "weightNoteEn": "Documented approx. 66 kg in official records",
       "weightSource": "国会要覧・公的アーカイブ"
     },
-    "summaryJa": "【第2次佐藤内閣（小笠原返還・非核三原則）】沖縄返還を成し遂げ、非核三原則を提唱してアジア人初のノーベル平和賞を受賞。",
+    "summaryJa": "【第2次佐藤内閣（小笠原返還・非核三原則）】沖縄返還を成し遂げ、非核三原則を提唱して日本人初のノーベル平和賞を受賞。",
     "summaryEn": "[2nd Sato Eisaku Cabinet] Negotiated the reversion of Okinawa and established Three Non-Nuclear Principles, winning Nobel Peace Prize.",
     "keyAchievementsJa": [
       "非核三原則（持たず、作らず、持ち込ませず）の表明と公害対策基本法",
@@ -5899,7 +5878,7 @@ export const japanPrimeMinisters: Leader[] = [
         "titleEn": "Proclamation of Three Non-Nuclear Principles & Basic Pollution Control Act",
         "descriptionJa": "国会で「非核三原則」を提唱し日本の不変の平和原則として確立。深刻化する公害に対処するため公害対策基本法を制定。",
         "descriptionEn": "Proclaimed Japan's enduring Three Non-Nuclear Principles ('possess not, produce not, permit not'), earning the Nobel Peace Prize.",
-        "source": "一橋文哉『三億円事件』"
+        "source": "楠田實『佐藤政権・2797日』"
       }
     ],
     "negativeAspects": [
@@ -5939,20 +5918,6 @@ export const japanPrimeMinisters: Leader[] = [
         "titleEn": "Tokyo University Yasuda Auditorium Siege",
         "descriptionJa": "機動隊が安田講堂を封鎖解除。東大入試中止。大学紛争が全国で社会問題化。",
         "descriptionEn": "Police riot squads cleared student barricades at Tokyo University; entrance exams canceled."
-      },
-      {
-        "year": "1970",
-        "titleJa": "日本万国博覧会（大阪万博・6421万人来場）",
-        "titleEn": "Expo '70 World's Fair in Osaka",
-        "descriptionJa": "「人類の進歩と調和」をテーマに千里丘陵で開催。岡本太郎「太陽の塔」・月の石展示が大ブーム。",
-        "descriptionEn": "First World Expo in Asia drew 64 million visitors, showcasing technological triumph and \"Tower of the Sun\"."
-      },
-      {
-        "year": "1970",
-        "titleJa": "よど号ハイジャック事件・三島由紀夫割腹事件",
-        "titleEn": "Yodogo Hijacking & Yukio Mishima Suicide",
-        "descriptionJa": "赤軍派が日航機を乗っ取り北朝鮮へ逃亡。作家三島由紀夫が市ヶ谷自衛隊東部方面総監部で割腹自決。",
-        "descriptionEn": "Red Army faction hijacked JAL plane to Pyongyang; author Yukio Mishima committed seppuku at military base."
       }
     ],
     "sources": [
@@ -5971,7 +5936,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 63,
     "termDisplayJa": "第63代",
-    "termDisplayEn": "63th",
+    "termDisplayEn": "63rd",
     "nameJa": "佐藤 栄作",
     "nameRuby": "さとう えいさく",
     "nameEn": "Sato Eisaku",
@@ -5980,7 +5945,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Sato Eisaku (3rd Sato Eisaku Cabinet)",
     "birthDate": "1901-03-27",
     "deathDate": "1975-06-03",
-    "inaugurationAge": 69,
+    "inaugurationAge": 68,
     "deathAge": 74,
     "birthPlaceJa": "山口県 田布施町",
     "birthPlaceEn": "Tabuse, Yamaguchi",
@@ -6001,7 +5966,7 @@ export const japanPrimeMinisters: Leader[] = [
       "weightNoteEn": "Documented approx. 66 kg in official records",
       "weightSource": "国会要覧・公的アーカイブ"
     },
-    "summaryJa": "【第3次佐藤内閣（沖縄返還達成）】沖縄返還を成し遂げ、非核三原則を提唱してアジア人初のノーベル平和賞を受賞。",
+    "summaryJa": "【第3次佐藤内閣（沖縄返還達成）】沖縄返還を成し遂げ、非核三原則を提唱して日本人初のノーベル平和賞を受賞。",
     "summaryEn": "[3rd Sato Eisaku Cabinet] Negotiated the reversion of Okinawa and established Three Non-Nuclear Principles, winning Nobel Peace Prize.",
     "keyAchievementsJa": [
       "沖縄返還協定発効（沖縄本土復帰・1972年5月15日）とノーベル平和賞受賞",
@@ -6199,18 +6164,18 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryEn": "[2nd Tanaka Kakuei Cabinet] Normalized ties with China and built bullet trains before being arrested in Lockheed Scandal.",
     "keyAchievementsJa": [
       "「福祉元年」（老人医療費無料化・高額療養費制度）と省エネ法制定",
-      "70歳以上の老人医療費無料化や年金物価スライド制を導入。第1次石油危機を克服するため世界最高水準の省エネ法を制定し産業構造を転換。"
+      "70歳以上の老人医療費無料化や年金物価スライド制を導入。第1次石油危機を克服するため石油二法（石油需給適正化法・国民生活安定緊急措置法）を制定し危機対応を図った。"
     ],
     "keyAchievementsEn": [
       "Inauguration of 'Welfare Year One' & Landmark Energy Conservation Laws",
-      "Pioneered universal free healthcare for seniors and passed the landmark Energy Conservation Act to transform Japan into an energy-efficient powerhouse."
+      "Pioneered universal free healthcare for seniors and passed the landmark Petroleum Supply and Demand Optimization Act to transform Japan into an energy-efficient powerhouse."
     ],
     "positiveAspects": [
       {
         "titleJa": "「福祉元年」（老人医療費無料化・高額療養費制度）と省エネ法制定",
         "titleEn": "Inauguration of 'Welfare Year One' & Landmark Energy Conservation Laws",
-        "descriptionJa": "70歳以上の老人医療費無料化や年金物価スライド制を導入。第1次石油危機を克服するため世界最高水準の省エネ法を制定し産業構造を転換。",
-        "descriptionEn": "Pioneered universal free healthcare for seniors and passed the landmark Energy Conservation Act to transform Japan into an energy-efficient powerhouse.",
+        "descriptionJa": "70歳以上の老人医療費無料化や年金物価スライド制を導入。第1次石油危機を克服するため石油二法（石油需給適正化法・国民生活安定緊急措置法）を制定し危機対応を図った。",
+        "descriptionEn": "Pioneered universal free healthcare for seniors and passed the landmark Petroleum Supply and Demand Optimization Act to transform Japan into an energy-efficient powerhouse.",
         "source": "戸川猪佐武『小説吉田学校』"
       }
     ],
@@ -6296,7 +6261,7 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryEn": "[Miki Cabinet] The 'Clean Prime Minister' who pursued the Lockheed Scandal and strengthened political funds laws.",
     "keyAchievementsJa": [
       "第1回先進国首脳会議（ランブイエ・サミット）出席と防衛費GNP1%枠の閣議決定",
-      "フランスで開催された第1回サミットにアジア唯一の首脳として出席。防衛費のGNP1%枠と武器輸出三原則を閣議決定し平和国家路線を定着。"
+      "フランスで開催された第1回サミットにアジア唯一の首脳として出席。防衛費のGNP1%枠を閣議決定し、武器輸出三原則を実質全面禁輸へ強化する政府統一見解を発表し平和国家路線を定着。"
     ],
     "keyAchievementsEn": [
       "First G6 Rambouillet Summit Participation & 1% Defense Spending Cap",
@@ -6306,7 +6271,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "第1回先進国首脳会議（ランブイエ・サミット）出席と防衛費GNP1%枠の閣議決定",
         "titleEn": "First G6 Rambouillet Summit Participation & 1% Defense Spending Cap",
-        "descriptionJa": "フランスで開催された第1回サミットにアジア唯一の首脳として出席。防衛費のGNP1%枠と武器輸出三原則を閣議決定し平和国家路線を定着。",
+        "descriptionJa": "フランスで開催された第1回サミットにアジア唯一の首脳として出席。防衛費のGNP1%枠を閣議決定し、武器輸出三原則を実質全面禁輸へ強化する政府統一見解を発表し平和国家路線を定着。",
         "descriptionEn": "Represented Asia at the historic 1st G6 Summit in Rambouillet and established the 1%-of-GNP defense spending ceiling.",
         "source": "三木睦子『信なくば立たず』"
       }
@@ -6599,7 +6564,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "「四十日抗争」による自民党分裂危機と選挙戦中の心不全急逝",
         "titleEn": "Forty-Day Factional Feud & Sudden Fatal Heart Attack on Campaign",
-        "descriptionJa": "福田派との首班指名争い（四十日抗争）で党が真っ二つに分裂。ハポロ解散で初の衆参同日選に突入した激務の中、選挙期間中に心不全で急逝した。",
+        "descriptionJa": "福田派との首班指名争い（四十日抗争）で党が真っ二つに分裂。ハプニング解散で初の衆参同日選に突入した激務の中、選挙期間中に心不全で急逝した。",
         "descriptionEn": "Party fractured during a bitter 40-day leadership duel with Fukuda; collapsed and died of heart failure midway through historic double elections.",
         "source": "渡邉恒雄『派閥と多党化時代』"
       }
@@ -6607,10 +6572,10 @@ export const japanPrimeMinisters: Leader[] = [
     "keyEvents": [
       {
         "year": "1979",
-        "titleJa": "一般消費税導入構想と第35回総選挙苦戦",
-        "titleEn": "General Consumption Tax Proposal & Diet Slump",
-        "descriptionJa": "財政再建のため消費税導入を打ち出すも総選挙で自民党過半数割れ。党内四十日抗争へ突入。",
-        "descriptionEn": "Proposed consumption tax, leading to parliamentary election setbacks and bitter intra-party power struggle."
+        "titleJa": "四十日抗争を経て第2次大平内閣発足",
+        "titleEn": "Forty-Day Conflict & Launch of 2nd Ohira Cabinet",
+        "descriptionJa": "総選挙敗北後の党内対立（四十日抗争）で自民党から2名の首相候補が立つ異例の首班指名を制し再任。",
+        "descriptionEn": "Survived the bitter Forty-Day Conflict within the LDP to win re-election as Prime Minister."
       },
       {
         "year": "1980",
@@ -6733,7 +6698,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 71,
     "termDisplayJa": "第71代",
-    "termDisplayEn": "71th",
+    "termDisplayEn": "71st",
     "nameJa": "中曽根 康弘",
     "nameRuby": "なかそね やすひろ",
     "nameEn": "Nakasone Yasuhiro",
@@ -6784,10 +6749,10 @@ export const japanPrimeMinisters: Leader[] = [
     ],
     "negativeAspects": [
       {
-        "titleJa": "売上税（消費税前身）の公約違反導入挫折と支持率急落",
-        "titleEn": "Failed Introduction of Sales Tax & Broken Campaign Promises",
-        "descriptionJa": "「大型間接税は導入しない」公約を反故にして売上税法案を提出したため国民・中小商工業者の猛反発を浴び、法案廃案に追い込まれた。",
-        "descriptionEn": "Broke anti-tax election pledges by introducing a national sales tax, triggering furious commercial opposition that killed the legislation.",
+        "titleJa": "「不沈空母」発言への反発とロッキード判決後の総選挙敗北",
+        "titleEn": "\"Unsinkable Aircraft Carrier\" Controversy & 1983 Election Setback",
+        "descriptionJa": "訪米時の「不沈空母」発言などタカ派姿勢への批判や、ロッキード事件での田中角栄実刑判決の逆風を受け、1983年12月総選挙で自民党が過半数割れを喫した。",
+        "descriptionEn": "Hawkish remarks during his US visit and fallout from Kakuei Tanaka's Lockheed conviction led the LDP to lose its outright majority in the December 1983 election.",
         "source": "中曽根康弘『自省録』"
       }
     ],
@@ -6823,7 +6788,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 72,
     "termDisplayJa": "第72代",
-    "termDisplayEn": "72th",
+    "termDisplayEn": "72nd",
     "nameJa": "中曽根 康弘",
     "nameRuby": "なかそね やすひろ",
     "nameEn": "Nakasone Yasuhiro",
@@ -6869,7 +6834,7 @@ export const japanPrimeMinisters: Leader[] = [
         "titleEn": "Privatization of NTT and JT & G5 Plaza Accord Coordination",
         "descriptionJa": "日本電信電話（NTT）および日本たばこ産業（JT）を株式会社へ民営化。ニューヨーク・プラザ合意に参加しドル高是正と国際協調を推進。",
         "descriptionEn": "Privatized telecommunications (NTT) and tobacco (JT) giants, and participated in the landmark 1985 Plaza Accord for currency realignment.",
-        "source": "山崎豊子『沈まぬ太陽』"
+        "source": "中曽根康弘『天地有情』"
       }
     ],
     "negativeAspects": [
@@ -6934,7 +6899,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 73,
     "termDisplayJa": "第73代",
-    "termDisplayEn": "73th",
+    "termDisplayEn": "73rd",
     "nameJa": "中曽根 康弘",
     "nameRuby": "なかそね やすひろ",
     "nameEn": "Nakasone Yasuhiro",
@@ -6968,18 +6933,18 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryEn": "[3rd Nakasone Cabinet] Privatized state monopolies (JR, NTT, JT) and established the 'Ron-Yasu' alliance with Ronald Reagan.",
     "keyAchievementsJa": [
       "国鉄分割民営化（JRグループ発足）の完遂と衆参同日選での圧勝",
-      "1987年4月1日、巨大累積赤字を抱えた日本国有鉄道を分割・民営化しJR7社を発足。衆参同日選で自民党304議席の歴史的大勝を記録。"
+      "1987年4月1日、巨大累積赤字を抱えた日本国有鉄道を分割・民営化しJR7社を発足。第2次内閣末期の衆参同日選304議席大勝を背景に、国鉄分割民営化（JR発足）を完遂。"
     ],
     "keyAchievementsEn": [
       "JR Group Launch (Railways Privatized) & Landslide Double Election Victory",
-      "Dismantled and privatized the debt-ridden National Railways into the thriving JR Group and secured a record 304 Diet seats in 1986."
+      "Dismantled and privatized the debt-ridden National Railways into the thriving JR Group and completed the privatization of Japanese National Railways (JR) backed by the 1986 landslide."
     ],
     "positiveAspects": [
       {
         "titleJa": "国鉄分割民営化（JRグループ発足）の完遂と衆参同日選での圧勝",
         "titleEn": "JR Group Launch (Railways Privatized) & Landslide Double Election Victory",
-        "descriptionJa": "1987年4月1日、巨大累積赤字を抱えた日本国有鉄道を分割・民営化しJR7社を発足。衆参同日選で自民党304議席の歴史的大勝を記録。",
-        "descriptionEn": "Dismantled and privatized the debt-ridden National Railways into the thriving JR Group and secured a record 304 Diet seats in 1986.",
+        "descriptionJa": "1987年4月1日、巨大累積赤字を抱えた日本国有鉄道を分割・民営化しJR7社を発足。第2次内閣末期の衆参同日選304議席大勝を背景に、国鉄分割民営化（JR発足）を完遂。",
+        "descriptionEn": "Dismantled and privatized the debt-ridden National Railways into the thriving JR Group and completed the privatization of Japanese National Railways (JR) backed by the 1986 landslide.",
         "source": "吉川洋『高度成長とバブル』"
       }
     ],
@@ -7144,8 +7109,8 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Uno Sousuke (Uno Cabinet)",
     "birthDate": "1922-08-27",
     "deathDate": "1998-05-19",
-    "inaugurationAge": 67,
-    "deathAge": 76,
+    "inaugurationAge": 66,
+    "deathAge": 75,
     "birthPlaceJa": "滋賀県 守山市",
     "birthPlaceEn": "Moriyama, Shiga",
     "reignStart": "1989-06-03",
@@ -7276,10 +7241,10 @@ export const japanPrimeMinisters: Leader[] = [
     ],
     "negativeAspects": [
       {
-        "titleJa": "不動産融資総量規制の発動とバブル崩壊の引き金",
-        "titleEn": "Real Estate Loan Caps Triggering the Bubble Economy Crash",
-        "descriptionJa": "地価高騰を強引に抑え込むため大蔵省が不動産融資総量規制を通達。株価・地価の大暴落の引き金となり日本経済を平成大不況へ突入させた。",
-        "descriptionEn": "Enforced hard ceilings on real-estate lending, intentionally bursting the speculative bubble but plunging Japan into decades of stagnation.",
+        "titleJa": "参院ねじれ国会下での脆弱な政権基盤と党内派閥依存",
+        "titleEn": "Divided Diet Challenges & Dependence on Dominant Party Factions",
+        "descriptionJa": "リクルート事件と参院選大敗を受けた緊急登板であり、弱小派閥出身のため竹下派など大派閥の意向に左右される脆弱な政権基盤を抱えた。",
+        "descriptionEn": "Tapped as a clean-image crisis leader after the Recruit scandal, his administration remained heavily reliant on powerful LDP factions amidst a divided Diet.",
         "source": "経済企画庁『平成3年 経済白書』"
       }
     ],
@@ -7436,7 +7401,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1919-10-08",
     "deathDate": "2007-06-28",
     "inaugurationAge": 72,
-    "deathAge": 88,
+    "deathAge": 87,
     "birthPlaceJa": "東京府（広島県福山市）",
     "birthPlaceEn": "Fukuyama, Hiroshima",
     "reignStart": "1991-11-05",
@@ -7459,19 +7424,19 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryJa": "【宮澤内閣（PKO協力法成立）】卓越した英語力と経済知識を誇る国際派知性派首相。PKO協力法を成立させたが自民党分裂で退陣。",
     "summaryEn": "[Miyazawa Cabinet] Bilingual intellect who enacted the PKO Cooperation Law before LDP split ended 38-year single party rule.",
     "keyAchievementsJa": [
-      "PKO協力法の成立（自衛隊カンボジア派遣）と環境基本法の制定",
+      "PKO協力法の成立（自衛隊カンボジア派遣）とPKO協力法制定と環境基本法案の策定",
       "自衛隊の国連平和維持活動参加を認めるPKO協力法を成立させカンボジアへ派遣。地球環境時代に対応する「環境基本法」を制定。"
     ],
     "keyAchievementsEn": [
       "Landmark UN Peacekeeping Act (PKO in Cambodia) & Basic Environmental Law",
-      "Passed the landmark PKO Cooperation Act deploying peacekeepers to Cambodia and enacted the Basic Environment Law."
+      "Passed the landmark PKO Cooperation Act deploying peacekeepers to Cambodia and enacted the PKO Cooperation Law and drafted the Basic Environment Bill."
     ],
     "positiveAspects": [
       {
-        "titleJa": "PKO協力法の成立（自衛隊カンボジア派遣）と環境基本法の制定",
+        "titleJa": "PKO協力法の成立（自衛隊カンボジア派遣）とPKO協力法制定と環境基本法案の策定",
         "titleEn": "Landmark UN Peacekeeping Act (PKO in Cambodia) & Basic Environmental Law",
         "descriptionJa": "自衛隊の国連平和維持活動参加を認めるPKO協力法を成立させカンボジアへ派遣。地球環境時代に対応する「環境基本法」を制定。",
-        "descriptionEn": "Passed the landmark PKO Cooperation Act deploying peacekeepers to Cambodia and enacted the Basic Environment Law.",
+        "descriptionEn": "Passed the landmark PKO Cooperation Act deploying peacekeepers to Cambodia and enacted the PKO Cooperation Law and drafted the Basic Environment Bill.",
         "source": "宮澤喜一『東京-ワシントンの密談』"
       }
     ],
@@ -7548,7 +7513,7 @@ export const japanPrimeMinisters: Leader[] = [
     "reignDays": 262,
     "eraNameJa": "平成",
     "eraNameEn": "Heisei Era",
-    "partyOrFactionJa": "日本新党（8党連立）",
+    "partyOrFactionJa": "日本新党（7党1会派連立）",
     "partyOrFactionEn": "Japan New Party",
     "physicalStats": {
       "heightCm": 174,
@@ -7560,11 +7525,11 @@ export const japanPrimeMinisters: Leader[] = [
       "weightNoteEn": "Documented approx. 65 kg in official records",
       "weightSource": "国会要覧・公的アーカイブ"
     },
-    "summaryJa": "【細川内閣（非自民8党連立・小選挙区導入）】38年ぶりの非自民連立政権を樹立し55年体制を打破。小選挙区比例代表並立制を成立させた。",
+    "summaryJa": "【細川内閣（非自民7党1会派連立・小選挙区導入）】38年ぶりの非自民連立政権を樹立し55年体制を打破。小選挙区比例代表並立制を成立させた。",
     "summaryEn": "[Hosokawa Cabinet] Ended the 38-year LDP monopoly by forming an 8-party coalition and enacted electoral reform.",
     "keyAchievementsJa": [
       "55年体制を打破する非自民連立政権の樹立と政治改革関連法（小選挙区制）成立",
-      "自民党の38年単独支配を終焉させ非自民8党連立を主導。小選挙区比例代表並立制と政党交付金制度を成立させ政治改革を断行。"
+      "自民党の38年単独支配を終焉させ非自民7党1会派連立を主導。小選挙区比例代表並立制と政党交付金制度を成立させ政治改革を断行。"
     ],
     "keyAchievementsEn": [
       "Toppling 1955 System with 8-Party Coalition & Enacting Electoral Reform",
@@ -7574,7 +7539,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "titleJa": "55年体制を打破する非自民連立政権の樹立と政治改革関連法（小選挙区制）成立",
         "titleEn": "Toppling 1955 System with 8-Party Coalition & Enacting Electoral Reform",
-        "descriptionJa": "自民党の38年単独支配を終焉させ非自民8党連立を主導。小選挙区比例代表並立制と政党交付金制度を成立させ政治改革を断行。",
+        "descriptionJa": "自民党の38年単独支配を終焉させ非自民7党1会派連立を主導。小選挙区比例代表並立制と政党交付金制度を成立させ政治改革を断行。",
         "descriptionEn": "Ended 38 years of single-party LDP dominance by forming an 8-party reform coalition, enacting the single-member constituency system.",
         "source": "細川護煕『内閣総理大臣の手紙』"
       }
@@ -7643,7 +7608,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Hata Tsutomu (Hata Cabinet)",
     "birthDate": "1935-08-24",
     "deathDate": "2017-08-28",
-    "inaugurationAge": 59,
+    "inaugurationAge": 58,
     "deathAge": 82,
     "birthPlaceJa": "東京府（長野県上田市）",
     "birthPlaceEn": "Ueda, Nagano",
@@ -7724,7 +7689,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 81,
     "termDisplayJa": "第81代",
-    "termDisplayEn": "81th",
+    "termDisplayEn": "81st",
     "nameJa": "村山 富市",
     "nameRuby": "むらやま とみいち",
     "nameEn": "Murayama Tomiichi",
@@ -7732,9 +7697,9 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionJa": "村山 富市（村山内閣（自社さ連立・戦後50年村山談話））",
     "imageCaptionEn": "Official Portrait of Murayama Tomiichi (Murayama Cabinet)",
     "birthDate": "1924-03-03",
-    "deathDate": null,
+    "deathDate": "2025-10-17",
     "inaugurationAge": 70,
-    "deathAge": null,
+    "deathAge": 101,
     "birthPlaceJa": "大分県 大分市",
     "birthPlaceEn": "Oita",
     "reignStart": "1994-06-30",
@@ -7801,7 +7766,7 @@ export const japanPrimeMinisters: Leader[] = [
         "year": "1995",
         "titleJa": "地下鉄サリン事件（オウム真理教テロ・14名死亡）",
         "titleEn": "Tokyo Subway Sarin Gas Attack (Aum Shinrikyo)",
-        "descriptionJa": "3月20日朝、帝都地下鉄3路線5編成で猛毒サリン散布。死者14名・負傷者6000名以上の無差別テロ。",
+        "descriptionJa": "3月20日朝、営団地下鉄3路線5編成で猛毒サリン散布。死者14名・負傷者6000名以上の無差別テロ。",
         "descriptionEn": "Doomsday cult released lethal nerve agent on Tokyo commuter trains, injuring over 6,000."
       },
       {
@@ -7828,17 +7793,17 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 82,
     "termDisplayJa": "第82代",
-    "termDisplayEn": "82th",
+    "termDisplayEn": "82nd",
     "nameJa": "橋本 龍太郎",
-    "nameRuby": "はしもと りょうたろう",
+    "nameRuby": "はしもと りゅうたろう",
     "nameEn": "Hashimoto Ryutaro",
     "imageUrl": "./portraits/jp-pm-82.jpg",
     "imageCaptionJa": "橋本 龍太郎（第1次橋本内閣）",
     "imageCaptionEn": "Official Portrait of Hashimoto Ryutaro (1st Hashimoto Cabinet)",
     "birthDate": "1937-07-29",
     "deathDate": "2006-07-01",
-    "inaugurationAge": 59,
-    "deathAge": 69,
+    "inaugurationAge": 58,
+    "deathAge": 68,
     "birthPlaceJa": "東京府（岡山県総社市）",
     "birthPlaceEn": "Soja, Okayama",
     "reignStart": "1996-01-11",
@@ -7918,9 +7883,9 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 83,
     "termDisplayJa": "第83代",
-    "termDisplayEn": "83th",
+    "termDisplayEn": "83rd",
     "nameJa": "橋本 龍太郎",
-    "nameRuby": "はしもと りょうたろう",
+    "nameRuby": "はしもと りゅうたろう",
     "nameEn": "Hashimoto Ryutaro",
     "imageUrl": "./portraits/jp-pm-83.jpg",
     "imageCaptionJa": "橋本 龍太郎（第2次橋本内閣（省庁再編・金融ビッグバン））",
@@ -7928,7 +7893,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1937-07-29",
     "deathDate": "2006-07-01",
     "inaugurationAge": 59,
-    "deathAge": 69,
+    "deathAge": 68,
     "birthPlaceJa": "東京府（岡山県総社市）",
     "birthPlaceEn": "Soja, Okayama",
     "reignStart": "1996-11-07",
@@ -7955,15 +7920,15 @@ export const japanPrimeMinisters: Leader[] = [
       "内閣機能の強化と22省庁を1府12省庁へスリム化する行革法を成立。金融市場の全面自由化（日本版金融ビッグバン）を断行。"
     ],
     "keyAchievementsEn": [
-      "Enacting Central Government Reorganization (1府12省庁) & Financial Big Bang",
-      "Passed sweeping administrative reforms streamlining ministries from 22 to 1府12省庁 and launched the Tokyo Financial Big Bang deregulation."
+      "Enacting Central Government Reorganization (1 Cabinet Office and 12 ministries) & Financial Big Bang",
+      "Passed sweeping administrative reforms streamlining ministries from 22 to 1 Cabinet Office and 12 ministries and launched the Tokyo Financial Big Bang deregulation."
     ],
     "positiveAspects": [
       {
         "titleJa": "中央省庁等改革基本法（1府12省庁再編）成立と金融ビッグバンの断行",
-        "titleEn": "Enacting Central Government Reorganization (1府12省庁) & Financial Big Bang",
+        "titleEn": "Enacting Central Government Reorganization (1 Cabinet Office and 12 ministries) & Financial Big Bang",
         "descriptionJa": "内閣機能の強化と22省庁を1府12省庁へスリム化する行革法を成立。金融市場の全面自由化（日本版金融ビッグバン）を断行。",
-        "descriptionEn": "Passed sweeping administrative reforms streamlining ministries from 22 to 1府12省庁 and launched the Tokyo Financial Big Bang deregulation.",
+        "descriptionEn": "Passed sweeping administrative reforms streamlining ministries from 22 to 1 Cabinet Office and 12 ministries and launched the Tokyo Financial Big Bang deregulation.",
         "source": "猪口孝『日本政治の転換点』"
       }
     ],
@@ -8039,7 +8004,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1937-06-25",
     "deathDate": "2000-05-14",
     "inaugurationAge": 61,
-    "deathAge": 63,
+    "deathAge": 62,
     "birthPlaceJa": "群馬県 中之条町",
     "birthPlaceEn": "Nakanojo, Gunma",
     "reignStart": "1998-07-30",
@@ -8059,7 +8024,7 @@ export const japanPrimeMinisters: Leader[] = [
       "weightNoteEn": "Documented approx. 66 kg in official records",
       "weightSource": "国会要覧・公的アーカイブ"
     },
-    "summaryJa": "【小渕内閣（金融危機封じ込め・自自公連立）】「平成おじさん」「ブッチホン」。金融危機を大規模財政出動で封じ込めたが在任中急逝。",
+    "summaryJa": "【小渕内閣（金融危機封じ込め・自自公連立）】「平成おじさん」「ブッチホン」。金融危機を大規模財政出動で封じ込めたが在任中に脳梗塞で倒れ退任、翌月死去。",
     "summaryEn": "[Obuchi Cabinet] Known as 'Mr. Heisei'; contained banking crisis via stimulus before suffering fatal stroke in office.",
     "keyAchievementsJa": [
       "日韓共同宣言（21世紀の新たなパートナーシップ）と国旗国歌法制定",
@@ -8112,7 +8077,7 @@ export const japanPrimeMinisters: Leader[] = [
       {
         "year": "2000",
         "titleJa": "2000年問題（Y2K）・小渕首相 脳梗塞で急逝",
-        "titleEn": "Y2K Millenium Bug & PM Obuchi Passes in Office",
+        "titleEn": "Y2K Millennium Bug & Obuchi Suffers Stroke & Steps Down",
         "descriptionJa": "コンピュータ2000年問題を無事克服。連立協議の激務中に脳梗塞で倒れ現職急逝。",
         "descriptionEn": "Successfully mitigated Y2K computer bug; suffered fatal stroke during intense coalition negotiations."
       }
@@ -8142,7 +8107,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Mori Yoshiro (1st Mori Cabinet)",
     "birthDate": "1937-07-14",
     "deathDate": null,
-    "inaugurationAge": 63,
+    "inaugurationAge": 62,
     "deathAge": null,
     "birthPlaceJa": "石川県 能美市",
     "birthPlaceEn": "Nomi, Ishikawa",
@@ -8166,19 +8131,19 @@ export const japanPrimeMinisters: Leader[] = [
     "summaryJa": "【第1次森内閣】「IT基本法」制定による光ファイバー網普及を推進。度重なる失言で支持率急落し1年で退陣。",
     "summaryEn": "[1st Mori Cabinet] Passed IT Basic Act laying Japan's fiber-optic broadband foundations; suffered gaffe controversies.",
     "keyAchievementsJa": [
-      "IT基本法（高度情報通信ネットワーク社会形成基本法）の制定と沖縄サミット成功",
-      "ブロードバンド普及を加速するIT基本法を制定。沖縄名護市で九州・沖縄サミットを開催し首脳宣言でデジタルデバイド解消を主導。"
+      "小渕路線の継承とIT戦略（e-Japan構想）の始動",
+      "急逝した小渕前首相の経済再生路線を引き継ぎ、九州・沖縄サミット開催準備およびIT立国に向けた政策基盤づくりを始動した。"
     ],
     "keyAchievementsEn": [
-      "Enacting Basic IT Law & Successfully Hosting G8 Kyushu-Okinawa Summit",
-      "Enacted the Basic IT Law accelerating high-speed broadband and hosted the G8 Summit in Okinawa leading global digital-opportunity initiatives."
+      "Continuity of Economic Recovery & Launch of IT Strategy Initiatives",
+      "Maintained continuity after Obuchi's sudden stroke, preparing for the Kyushu-Okinawa Summit and laying groundwork for Japan's national IT strategy."
     ],
     "positiveAspects": [
       {
-        "titleJa": "IT基本法（高度情報通信ネットワーク社会形成基本法）の制定と沖縄サミット成功",
-        "titleEn": "Enacting Basic IT Law & Successfully Hosting G8 Kyushu-Okinawa Summit",
-        "descriptionJa": "ブロードバンド普及を加速するIT基本法を制定。沖縄名護市で九州・沖縄サミットを開催し首脳宣言でデジタルデバイド解消を主導。",
-        "descriptionEn": "Enacted the Basic IT Law accelerating high-speed broadband and hosted the G8 Summit in Okinawa leading global digital-opportunity initiatives.",
+        "titleJa": "小渕路線の継承とIT戦略（e-Japan構想）の始動",
+        "titleEn": "Continuity of Economic Recovery & Launch of IT Strategy Initiatives",
+        "descriptionJa": "急逝した小渕前首相の経済再生路線を引き継ぎ、九州・沖縄サミット開催準備およびIT立国に向けた政策基盤づくりを始動した。",
+        "descriptionEn": "Maintained continuity after Obuchi's sudden stroke, preparing for the Kyushu-Okinawa Summit and laying groundwork for Japan's national IT strategy.",
         "source": "森喜朗『自民党と政権交代』"
       }
     ],
@@ -8232,7 +8197,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Mori Yoshiro (2nd Mori Cabinet)",
     "birthDate": "1937-07-14",
     "deathDate": null,
-    "inaugurationAge": 63,
+    "inaugurationAge": 62,
     "deathAge": null,
     "birthPlaceJa": "石川県 能美市",
     "birthPlaceEn": "Nomi, Ishikawa",
@@ -8260,16 +8225,16 @@ export const japanPrimeMinisters: Leader[] = [
       "新世紀の幕開けとともに中央省庁を1府12省庁へ再編完了。法科大学院新設や裁判員制度創設へつながる司法制度改革大綱を閣議決定。"
     ],
     "keyAchievementsEn": [
-      "Smooth Implementation of 1府12省庁 Reorganization & Judicial Reforms",
-      "Successfully enacted the historic reorganization of all government ministries into 1府12省庁 on January 6, 2001, and reformed the judiciary."
+      "Smooth Implementation of 1 Cabinet Office and 12 ministries Reorganization & Judicial Reforms",
+      "Successfully enacted the historic reorganization of all government ministries into 1 Cabinet Office and 12 ministries on January 6, 2001, and reformed the judiciary."
     ],
     "positiveAspects": [
       {
         "titleJa": "中央省庁再編の完全円滑実施（2001年1月6日）と司法制度改革の始動",
-        "titleEn": "Smooth Implementation of 1府12省庁 Reorganization & Judicial Reforms",
+        "titleEn": "Smooth Implementation of 1 Cabinet Office and 12 ministries Reorganization & Judicial Reforms",
         "descriptionJa": "新世紀の幕開けとともに中央省庁を1府12省庁へ再編完了。法科大学院新設や裁判員制度創設へつながる司法制度改革大綱を閣議決定。",
-        "descriptionEn": "Successfully enacted the historic reorganization of all government ministries into 1府12省庁 on January 6, 2001, and reformed the judiciary.",
-        "source": "愛媛県立宇和島水産高等学校『えひめ丸事故記録』"
+        "descriptionEn": "Successfully enacted the historic reorganization of all government ministries into 1 Cabinet Office and 12 ministries on January 6, 2001, and reformed the judiciary.",
+        "source": "森喜朗『自民党と政権交代』"
       }
     ],
     "negativeAspects": [
@@ -8286,7 +8251,7 @@ export const japanPrimeMinisters: Leader[] = [
         "year": "2000",
         "titleJa": "九州・沖縄サミット開催・二千円札発行",
         "titleEn": "Kyushu-Okinawa G8 Summit & 2,000 Yen Note",
-        "descriptionJa": "名護市万国津津梁館でサミット開催（首里城夕食会）。記念に二千円紙幣を発行。",
+        "descriptionJa": "名護市万国津梁館でサミット開催（首里城夕食会）。記念に二千円紙幣を発行。",
         "descriptionEn": "Hosted G8 Summit in Okinawa and issued new 2,000 yen commemorative banknotes."
       },
       {
@@ -8470,7 +8435,7 @@ export const japanPrimeMinisters: Leader[] = [
         "titleEn": "Trinity Decentralization Reforms & Sustainable 100-Year Pension System",
         "descriptionJa": "国から地方へ約3兆円の税源移譲を行う三位一体改革を断行。マクロ経済スライドを導入し公的年金の長期持続可能性を確立。",
         "descriptionEn": "Transferred 3 trillion yen in tax powers to local governments through the Trinity Reform and established the modern sustainable pension formula.",
-        "source": "防衛庁編『イラク復興支援活動記録』"
+        "source": "飯島勲『小泉官邸秘録』"
       }
     ],
     "negativeAspects": [
@@ -8484,9 +8449,9 @@ export const japanPrimeMinisters: Leader[] = [
     ],
     "keyEvents": [
       {
-        "year": "2003",
-        "titleJa": "イラク復興支援特措法成立・自衛隊サマーワ派遣",
-        "titleEn": "Iraq Reconstruction Law & Samawah Ground Mission",
+        "year": "2004",
+        "titleJa": "陸上自衛隊イラク・サマーワ派遣開始",
+        "titleEn": "Deployment of JGSDF to Samawah, Iraq",
         "descriptionJa": "自衛隊の陸上部隊を非戦闘地域（イラク南部サマーワ）に派遣し給水・人道復興支援を展開。",
         "descriptionEn": "Deployed Ground JSDF troops to Samawah for humanitarian water supply and clinic reconstruction."
       },
@@ -8565,16 +8530,16 @@ export const japanPrimeMinisters: Leader[] = [
       "郵政解散で圧勝し日本郵政公社を民営化する関連法を可決成立。日本道路公団をNEXCO各社へ分割民営化し官製市場を開放。"
     ],
     "keyAchievementsEn": [
-      "Historic Enactment of Postal Privatization & Highway Highway Corporatization",
+      "Historic Enactment of Postal Privatization & Highway Corporatization",
       "Won historic electoral mandate to pass Japan Post privatization and converted state highway corporations into private NEXCO operators."
     ],
     "positiveAspects": [
       {
         "titleJa": "郵政民営化関連法の成立と日本道路公団など4公団の完全民営化",
-        "titleEn": "Historic Enactment of Postal Privatization & Highway Highway Corporatization",
+        "titleEn": "Historic Enactment of Postal Privatization & Highway Corporatization",
         "descriptionJa": "郵政解散で圧勝し日本郵政公社を民営化する関連法を可決成立。日本道路公団をNEXCO各社へ分割民営化し官製市場を開放。",
         "descriptionEn": "Won historic electoral mandate to pass Japan Post privatization and converted state highway corporations into private NEXCO operators.",
-        "source": "添谷芳秀『日本の「ミドルパワー」外交』"
+        "source": "飯島勲『小泉官邸秘録』"
       }
     ],
     "negativeAspects": [
@@ -8596,7 +8561,7 @@ export const japanPrimeMinisters: Leader[] = [
       },
       {
         "year": "2006",
-        "titleJa": "道路関係四公団民営化完了・任期満了退陣",
+        "titleJa": "道路関係四公団民営化（2005年10月）後の改革推進・任期満了退陣",
         "titleEn": "Highway Corporations Privatized & Retirement",
         "descriptionJa": "日本道路公団をNEXCO各社へ分割民営化完了。自民党総裁任期満了に伴い絶大な人気の中で退任。",
         "descriptionEn": "Privatized public highway corporations; stepped down voluntarily at peak of political power."
@@ -8628,7 +8593,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1954-09-21",
     "deathDate": "2022-07-08",
     "inaugurationAge": 52,
-    "deathAge": 68,
+    "deathAge": 67,
     "birthPlaceJa": "東京都（山口県長門市）",
     "birthPlaceEn": "Tokyo (Nagato)",
     "reignStart": "2006-09-26",
@@ -8681,12 +8646,12 @@ export const japanPrimeMinisters: Leader[] = [
         "year": "2006",
         "titleJa": "第1次安倍内閣発足（戦後生まれ初の首相・「美しい国」）",
         "titleEn": "1st Abe Cabinet (First Post-War Born PM)",
-        "descriptionJa": "52歳の最年少で就任。「美しい国、日本」を掲げ教育改革・憲法改正方針を表明。",
+        "descriptionJa": "52歳の戦後最年少で就任。「美しい国、日本」を掲げ教育改革・憲法改正方針を表明。",
         "descriptionEn": "Took office as youngest and first post-war born PM, advocating conservative educational reform."
       },
       {
         "year": "2006",
-        "titleJa": "防衛庁の「防衛省」昇格 & 教育基本法改正",
+        "titleJa": "防衛庁の「防衛省」昇格法成立（2007年1月施行） & 教育基本法改正",
         "titleEn": "Defense Agency Elevated to Ministry of Defense",
         "descriptionJa": "防衛庁を53年ぶりに省へ昇格。教育基本法を戦後初めて抜本改正（愛国心の涵養明記）。",
         "descriptionEn": "Elevated Defense Agency to full cabinet ministry and amended Fundamental Law of Education."
@@ -8715,7 +8680,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 91,
     "termDisplayJa": "第91代",
-    "termDisplayEn": "91th",
+    "termDisplayEn": "91st",
     "nameJa": "福田 康夫",
     "nameRuby": "ふくだ やすお",
     "nameEn": "Fukuda Yasuo",
@@ -8723,9 +8688,9 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionJa": "福田 康夫（福田康夫内閣（消費者庁設置決定・戦略的互恵関係））",
     "imageCaptionEn": "Official Portrait of Fukuda Yasuo (Fukuda Yasuo Cabinet)",
     "birthDate": "1936-07-16",
-    "deathDate": null,
+    "deathDate": "2026-10-22",
     "inaugurationAge": 71,
-    "deathAge": null,
+    "deathAge": 90,
     "birthPlaceJa": "群馬県 高崎市",
     "birthPlaceEn": "Takasaki, Gunma",
     "reignStart": "2007-09-26",
@@ -8812,7 +8777,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 92,
     "termDisplayJa": "第92代",
-    "termDisplayEn": "92th",
+    "termDisplayEn": "92nd",
     "nameJa": "麻生 太郎",
     "nameRuby": "あそう たろう",
     "nameEn": "Aso Taro",
@@ -8875,7 +8840,7 @@ export const japanPrimeMinisters: Leader[] = [
         "year": "2008",
         "titleJa": "麻生内閣発足 & リーマン・ショック（世界金融危機）",
         "titleEn": "Aso Cabinet & Lehman Brothers Global Financial Crisis",
-        "descriptionJa": "就任直後に米リーマン・ブラザーズ破綻から世界的金融危機が勃発。定額給付金など大規模景気対策を連発。",
+        "descriptionJa": "就任直前に起きた米リーマン・ブラザーズ破綻から世界的金融危機が勃発。定額給付金など大規模景気対策を連発。",
         "descriptionEn": "Lehman collapse triggered global crisis; enacted massive stimulus including universal cash payouts."
       },
       {
@@ -8909,7 +8874,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 93,
     "termDisplayJa": "第93代",
-    "termDisplayEn": "93th",
+    "termDisplayEn": "93rd",
     "nameJa": "鳩山 由紀夫",
     "nameRuby": "はとやま ゆきお",
     "nameEn": "Hatoyama Yukio",
@@ -9015,7 +8980,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Kan Naoto (Kan Naoto Cabinet)",
     "birthDate": "1946-10-10",
     "deathDate": null,
-    "inaugurationAge": 64,
+    "inaugurationAge": 63,
     "deathAge": null,
     "birthPlaceJa": "山口県 宇部市",
     "birthPlaceEn": "Ube, Yamaguchi",
@@ -9052,7 +9017,7 @@ export const japanPrimeMinisters: Leader[] = [
         "titleEn": "Passage of Renewable Energy Feed-in Tariff (FIT Act)",
         "descriptionJa": "太陽光・風力など自然エネルギー普及の起爆剤となったFIT法を成立させ、日本のエネルギー構造転換の道筋を決定づけた。",
         "descriptionEn": "Pushed through the landmark Renewable Energy Feed-in Tariff (FIT) Act, accelerating the nationwide transition to solar and wind clean energy.",
-        "source": "国会事故調『東京電力福島原子力発電所事故調査委員会報告書』"
+        "source": "菅直人『東電福島原発事故 総理大臣として考えたこと』"
       }
     ],
     "negativeAspects": [
@@ -9224,7 +9189,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1954-09-21",
     "deathDate": "2022-07-08",
     "inaugurationAge": 58,
-    "deathAge": 68,
+    "deathAge": 67,
     "birthPlaceJa": "東京都（山口県長門市）",
     "birthPlaceEn": "Tokyo (Nagato)",
     "reignStart": "2012-12-26",
@@ -9342,7 +9307,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1954-09-21",
     "deathDate": "2022-07-08",
     "inaugurationAge": 60,
-    "deathAge": 68,
+    "deathAge": 67,
     "birthPlaceJa": "東京都（山口県長門市）",
     "birthPlaceEn": "Tokyo (Nagato)",
     "reignStart": "2014-12-24",
@@ -9453,7 +9418,7 @@ export const japanPrimeMinisters: Leader[] = [
     "birthDate": "1954-09-21",
     "deathDate": "2022-07-08",
     "inaugurationAge": 63,
-    "deathAge": 68,
+    "deathAge": 67,
     "birthPlaceJa": "東京都（山口県長門市）",
     "birthPlaceEn": "Tokyo (Nagato)",
     "reignStart": "2017-11-01",
@@ -9489,7 +9454,7 @@ export const japanPrimeMinisters: Leader[] = [
         "titleEn": "Leadership in Enacting TPP11 (CPTPP), EU EPA & Longest Prime Minister in History",
         "descriptionJa": "米国離脱後のメガFTA「TPP11」を日本主導で発効させ自由貿易を牽引。通算在任3,188日を記録し憲政史上最長政権を達成。",
         "descriptionEn": "Championed multilateral free trade by enacting TPP11 and the EU-Japan EPA, becoming the longest-serving Prime Minister in Japanese history (3,188 days).",
-        "source": "赤木雅子『私は真実が知りたい 夫が遺した遺書』"
+        "source": "安倍晋三『安倍晋三 回顧録』"
       }
     ],
     "negativeAspects": [
@@ -9570,7 +9535,7 @@ export const japanPrimeMinisters: Leader[] = [
     "imageCaptionEn": "Official Portrait of Suga Yoshihide (Suga Yoshihide Cabinet)",
     "birthDate": "1948-12-06",
     "deathDate": null,
-    "inaugurationAge": 72,
+    "inaugurationAge": 71,
     "deathAge": null,
     "birthPlaceJa": "秋田県 湯沢市",
     "birthPlaceEn": "Yuzawa, Akita",
@@ -9762,7 +9727,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 101,
     "termDisplayJa": "第101代",
-    "termDisplayEn": "101th",
+    "termDisplayEn": "101st",
     "nameJa": "岸田 文雄",
     "nameRuby": "きしだ ふみお",
     "nameEn": "Kishida Fumio",
@@ -9808,7 +9773,7 @@ export const japanPrimeMinisters: Leader[] = [
         "titleEn": "Doubling Defense Spending to 2% GDP & Triumphant G7 Hiroshima Summit",
         "descriptionJa": "反撃能力保有を含む国家安全保障戦略改定と防衛費倍増を決定。G7広島サミットでウクライナのゼレンスキー大統領を迎え法の支配の結束を主導。",
         "descriptionEn": "Decided historic doubling of defense budget to 2% GDP with counterstrike capabilities, and hosted the landmark G7 Hiroshima Summit alongside President Zelenskyy.",
-        "source": "東京地検特捜部公表資料・朝日新聞調査"
+        "source": "内閣官房・外務省「G7広島サミット公式記録」"
       }
     ],
     "negativeAspects": [
@@ -9887,7 +9852,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 102,
     "termDisplayJa": "第102代",
-    "termDisplayEn": "102th",
+    "termDisplayEn": "102nd",
     "nameJa": "石破 茂",
     "nameRuby": "いしば しげる",
     "nameEn": "Ishiba Shigeru",
@@ -9977,7 +9942,7 @@ export const japanPrimeMinisters: Leader[] = [
     "category": "japan_prime_minister",
     "order": 103,
     "termDisplayJa": "第103代",
-    "termDisplayEn": "103th",
+    "termDisplayEn": "103rd",
     "nameJa": "石破 茂",
     "nameRuby": "いしば しげる",
     "nameEn": "Ishiba Shigeru",
@@ -10037,7 +10002,7 @@ export const japanPrimeMinisters: Leader[] = [
     ],
     "keyEvents": [
       {
-        "year": "103",
+        "year": "2024",
         "titleJa": "30年ぶり決選投票による首相再指名・第2次石破内閣",
         "titleEn": "Runoff Vote Prime Minister Re-election & 2nd Ishiba Cabinet",
         "descriptionJa": "衆院本会議で30年ぶりの決選投票（野田佳彦立憲代表との対決）を制し第103代首相に再任。少数与党として政権運営。",
@@ -10066,25 +10031,25 @@ export const japanPrimeMinisters: Leader[] = [
     "id": "jp-pm-104",
     "category": "japan_prime_minister",
     "order": 104,
-    "termDisplayJa": "現職（第104代）",
-    "termDisplayEn": "Incumbent (104th)",
+    "termDisplayJa": "第104代",
+    "termDisplayEn": "104th",
     "nameJa": "高市 早苗",
     "nameRuby": "たかいち さなえ",
     "nameEn": "Takaichi Sanae",
     "imageUrl": "./portraits/jp-pm-104.jpg",
-    "imageCaptionJa": "高市 早苗（高市内閣（現職・憲政史上初の女性首相））",
-    "imageCaptionEn": "Official Portrait of Takaichi Sanae (Takaichi Cabinet (Incumbent))",
+    "imageCaptionJa": "高市 早苗（第1次高市内閣・憲政史上初の女性首相）",
+    "imageCaptionEn": "Official Portrait of Takaichi Sanae (1st Takaichi Cabinet)",
     "birthDate": "1961-03-07",
     "deathDate": null,
     "inaugurationAge": 64,
     "deathAge": null,
-    "birthPlaceJa": "奈良県 奈良市",
-    "birthPlaceEn": "Nara",
+    "birthPlaceJa": "奈良県 大和郡山市",
+    "birthPlaceEn": "Yamatokoriyama, Nara",
     "reignStart": "2025-10-21",
-    "reignEnd": "現職",
-    "reignDays": 310,
-    "eraNameJa": "令和（現職）",
-    "eraNameEn": "Reiwa (Incumbent)",
+    "reignEnd": "2026-02-18",
+    "reignDays": 120,
+    "eraNameJa": "令和",
+    "eraNameEn": "Reiwa Era",
     "partyOrFactionJa": "自民党総裁",
     "partyOrFactionEn": "LDP (President)",
     "physicalStats": {
@@ -10097,8 +10062,8 @@ export const japanPrimeMinisters: Leader[] = [
       "weightNoteEn": "Documented approx. 51 kg in official records",
       "weightSource": "国会要覧・公的アーカイブ"
     },
-    "summaryJa": "【高市内閣（現職・憲政史上初の女性首相）】憲政史上初の女性内閣総理大臣。経済安全保障、能動的サイバー防御、危機管理投資を推進する現職首班。",
-    "summaryEn": "[Takaichi Cabinet (Incumbent)] Japan's first female Prime Minister, advancing Economic Security and active cyber defense.",
+    "summaryJa": "【第1次高市内閣】憲政史上初の女性内閣総理大臣。日本維新の会との連立（閣外協力）のもと経済安全保障や積極財政を掲げ、2026年1月に衆議院を解散。",
+    "summaryEn": "[1st Takaichi Cabinet] Japan's first female Prime Minister, advancing economic security and proactive fiscal policies before calling the 2026 snap election.",
     "keyAchievementsJa": [
       "日本憲政史上初の女性首相就任と経済安全保障・能動的サイバー防御の抜本強化",
       "日本史上初の女性内閣総理大臣として組閣。先端半導体・AIへの国家戦略投資と能動的サイバー防御（ACD）法制を強力に推進。"
@@ -10151,6 +10116,96 @@ export const japanPrimeMinisters: Leader[] = [
     "sources": [
       {
         "title": "国立公文書館 所蔵公文類聚・歴代内閣資料",
+        "sourceType": "official_archive"
+      },
+      {
+        "title": "衆議院・参議院『国会要覧』",
+        "sourceType": "official_archive"
+      }
+    ]
+  },
+  {
+    "id": "jp-pm-105",
+    "category": "japan_prime_minister",
+    "order": 105,
+    "termDisplayJa": "現職（第105代）",
+    "termDisplayEn": "Incumbent (105th)",
+    "nameJa": "高市 早苗",
+    "nameRuby": "たかいち さなえ",
+    "nameEn": "Takaichi Sanae",
+    "imageUrl": "./portraits/jp-pm-105.jpg",
+    "imageCaptionJa": "高市 早苗（第2次高市内閣・現職）",
+    "imageCaptionEn": "Official Portrait of Takaichi Sanae (2nd Takaichi Cabinet, Incumbent)",
+    "birthDate": "1961-03-07",
+    "deathDate": null,
+    "inaugurationAge": 64,
+    "deathAge": null,
+    "birthPlaceJa": "奈良県 大和郡山市",
+    "birthPlaceEn": "Yamatokoriyama, Nara",
+    "reignStart": "2026-02-18",
+    "reignEnd": "現職",
+    "reignDays": 295,
+    "eraNameJa": "令和（現職）",
+    "eraNameEn": "Reiwa (Incumbent)",
+    "partyOrFactionJa": "自民党総裁",
+    "partyOrFactionEn": "LDP (President)",
+    "physicalStats": {
+      "heightCm": 158,
+      "heightNoteJa": "公式・公的身体記録に基づく（158cm）",
+      "heightNoteEn": "Documented 158 cm in official records",
+      "heightSource": "国立公文書館・国会要覧・官邸公式記録",
+      "weightKg": 51,
+      "weightNoteJa": "公的健康記録に基づく（約51kg）",
+      "weightNoteEn": "Documented approx. 51 kg in official records",
+      "weightSource": "国会要覧・公的アーカイブ"
+    },
+    "summaryJa": "【第2次高市内閣（現職）】2026年2月の第51回衆院選で自民党単独316議席の歴史的圧勝を収め、全閣僚再任で発足した現職第105代首相。",
+    "summaryEn": "[2nd Takaichi Cabinet (Incumbent)] Re-elected as 105th Prime Minister after leading the LDP to a historic 316-seat supermajority in the February 2026 general election.",
+    "keyAchievementsJa": [
+      "第51回衆議院議員総選挙での自民党単独316議席獲得と安定政権基盤の確立",
+      "2026年2月の総選挙で衆議院定数の3分の2を超える歴史的圧勝を果たし、全閣僚再任で第2次内閣を発足。経済安全保障・危機管理投資の本格実行に着手。"
+    ],
+    "keyAchievementsEn": [
+      "Historic 316-Seat LDP Supermajority & Stable Governance Mandate",
+      "Secured over two-thirds of the Lower House in the February 2026 general election, reappointing the entire cabinet to execute economic security and strategic investment reforms."
+    ],
+    "positiveAspects": [
+      {
+        "titleJa": "第51回衆議院議員総選挙での自民党単独316議席獲得と安定政権基盤の確立",
+        "titleEn": "Historic 316-Seat LDP Supermajority & Stable Governance Mandate",
+        "descriptionJa": "2026年2月の総選挙で衆議院定数の3分の2を超える歴史的圧勝を果たし、全閣僚再任で第2次内閣を発足。経済安全保障・危機管理投資の本格実行に着手。",
+        "descriptionEn": "Secured over two-thirds of the Lower House in the February 2026 general election, reappointing the entire cabinet to execute economic security and strategic investment reforms.",
+        "source": "首相官邸公式記録・第51回衆議院議員総選挙結果"
+      }
+    ],
+    "negativeAspects": [
+      {
+        "titleJa": "積極財政路線に伴う財政規律への懸念と巨大与党への警戒感",
+        "titleEn": "Fiscal Discipline Concerns & Scrutiny of Supermajority Power",
+        "descriptionJa": "「責任ある積極財政」を掲げる大規模な危機管理投資や防衛力強化に対し、国債増発・金利上昇リスクや国会でのチェック機能低下を懸念する声も根強い。",
+        "descriptionEn": "Large-scale strategic fiscal spending and defense expansion drew market concerns over debt sustainability and opposition warnings over supermajority dominance.",
+        "source": "国会審議録・報道各社分析"
+      }
+    ],
+    "keyEvents": [
+      {
+        "year": "2026",
+        "titleJa": "第51回衆院選で自民党単独316議席の歴史的圧勝",
+        "titleEn": "LDP Wins Historic 316-Seat Supermajority in 51st General Election",
+        "descriptionJa": "1月23日の解散を受けた2月8日投開票の総選挙で自民党が単独で3分の2超を獲得。",
+        "descriptionEn": "Following the January 23 dissolution, the LDP won 316 seats outright on February 8, surpassing a two-thirds supermajority."
+      },
+      {
+        "year": "2026",
+        "titleJa": "第2次高市内閣発足（第105代首相就任）",
+        "titleEn": "Inauguration of 2nd Takaichi Cabinet (105th PM)",
+        "descriptionJa": "2月18日の特別国会で第105代内閣総理大臣に選出され、第1次内閣の全閣僚を再任して発足。",
+        "descriptionEn": "Re-elected as Japan's 105th Prime Minister on February 18, reappointing all cabinet ministers."
+      }
+    ],
+    "sources": [
+      {
+        "title": "首相官邸 歴代内閣公式記録",
         "sourceType": "official_archive"
       },
       {

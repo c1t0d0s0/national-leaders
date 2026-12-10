@@ -69,7 +69,7 @@ export const usPresidents: Leader[] = [
         "year": "1789",
         "titleJa": "初代合衆国大統領就任・最高裁判所設置",
         "titleEn": "Inauguration & Judiciary Act of 1789",
-        "descriptionJa": "ニューヨークで初代大統領就任宣誓。連邦最高裁判所・司法省を創設。",
+        "descriptionJa": "ニューヨークで初代大統領就任宣誓。連邦最高裁判所・連邦裁判所制度を創設。",
         "descriptionEn": "Took oath of office in New York; Judiciary Act established federal court system and Supreme Court."
       },
       {
@@ -541,7 +541,7 @@ export const usPresidents: Leader[] = [
     "birthPlaceEn": "Braintree, Massachusetts",
     "reignStart": "1825-03-04",
     "reignEnd": "1829-03-04",
-    "reignDays": 1460,
+    "reignDays": 1461,
     "eraNameJa": "好感情の時代",
     "eraNameEn": "Era of Good Feelings",
     "partyOrFactionJa": "国民共和党",
@@ -560,7 +560,7 @@ export const usPresidents: Leader[] = [
     "summaryEn": "Brilliant diplomat who served in the House after his presidency fighting passionately against slavery.",
     "keyAchievementsJa": [
       "国立天文台・大学構想と退任後の下院における奴隷制廃止闘争",
-      "運河・高速道路・国立天文台の建設など科学・インフラ振興を提唱。退任後に下院議員としてアミスタッド号事件などで奴隷制と戦い抜いた。"
+      "運河・幹線道路・国立天文台の建設など科学・インフラ振興を提唱。退任後に下院議員としてアミスタッド号事件などで奴隷制と戦い抜いた。"
     ],
     "keyAchievementsEn": [
       "National Infrastructure Vision & Heroic Anti-Slavery Battles in Congress",
@@ -570,7 +570,7 @@ export const usPresidents: Leader[] = [
       {
         "titleJa": "国立天文台・大学構想と退任後の下院における奴隷制廃止闘争",
         "titleEn": "National Infrastructure Vision & Heroic Anti-Slavery Battles in Congress",
-        "descriptionJa": "運河・高速道路・国立天文台の建設など科学・インフラ振興を提唱。退任後に下院議員としてアミスタッド号事件などで奴隷制と戦い抜いた。",
+        "descriptionJa": "運河・幹線道路・国立天文台の建設など科学・インフラ振興を提唱。退任後に下院議員としてアミスタッド号事件などで奴隷制と戦い抜いた。",
         "descriptionEn": "Championed federal infrastructure and scientific development; later served in the House courageously fighting the 'gag rule' to abolish slavery.",
         "source": "ウィリアム・リー・ミラー『奴隷制との闘い』"
       }
@@ -742,7 +742,7 @@ export const usPresidents: Leader[] = [
     "birthPlaceEn": "Kinderhook, New York",
     "reignStart": "1837-03-04",
     "reignEnd": "1841-03-04",
-    "reignDays": 1460,
+    "reignDays": 1461,
     "eraNameJa": "ジャクソニアン時代",
     "eraNameEn": "Jacksonian Era",
     "partyOrFactionJa": "民主党",
@@ -804,7 +804,7 @@ export const usPresidents: Leader[] = [
         "year": "1839",
         "titleJa": "アミスタッド号奴隷反乱事件裁判",
         "titleEn": "Amistad Captive Africans Supreme Court Case",
-        "descriptionJa": "拿捕された奴隷船反乱のアフリカ人らの自由を巡る裁判で最高裁が無罪釈放判決。",
+        "descriptionJa": "拿捕された奴隷船反乱のアフリカ人らの自由を巡る裁判でのち1841年に最高裁が無罪釈放判決。",
         "descriptionEn": "Supreme Court ruled in favor of rebellious Mende captives who seized Spanish slave ship Amistad."
       }
     ],
@@ -1138,13 +1138,13 @@ export const usPresidents: Leader[] = [
       "「オールド・ラフ・アンド・レディ」。南部奴隷主でありながら連邦分裂の脅迫を断固拒絶し、カリフォルニアを奴隷制のない自由州として連邦加盟させる方針を貫いた。"
     ],
     "keyAchievementsEn": [
-      "Hero of Buena Vista & Stanch Defense of the Union Over Compromise",
+      "Hero of Buena Vista & Staunch Defense of the Union Over Compromise",
       "Military hero of Buena Vista who fiercely defended the Union against southern secessionists and supported admitting California as a free state."
     ],
     "positiveAspects": [
       {
         "titleJa": "米墨戦争ブエナ・ビスタの英雄と連邦維持・自由州加盟の断固支持",
-        "titleEn": "Hero of Buena Vista & Stanch Defense of the Union Over Compromise",
+        "titleEn": "Hero of Buena Vista & Staunch Defense of the Union Over Compromise",
         "descriptionJa": "「オールド・ラフ・アンド・レディ」。南部奴隷主でありながら連邦分裂の脅迫を断固拒絶し、カリフォルニアを奴隷制のない自由州として連邦加盟させる方針を貫いた。",
         "descriptionEn": "Military hero of Buena Vista who fiercely defended the Union against southern secessionists and supported admitting California as a free state.",
         "source": "エルバート・スミス『ザカリー・テイラーの大統領職』"
@@ -1225,7 +1225,7 @@ export const usPresidents: Leader[] = [
     "summaryEn": "Dispatched Commodore Perry to open Japan to trade in 1853 and signed the Compromise of 1850.",
     "keyAchievementsJa": [
       "ペリー提督日本派遣（浦賀来航・開国）と1850年の妥協成立による内戦回避",
-      "マシュー・ペリー艦隊を日本へ派遣し日米和親条約・日本の開国を主導。カリフォルニア自由州加盟など「1850年の妥協」を成立させ内戦を回避。"
+      "マシュー・ペリー艦隊を日本へ派遣し日本の開国への道を開いた。カリフォルニア自由州加盟など「1850年の妥協」を成立させ内戦を回避。"
     ],
     "keyAchievementsEn": [
       "Dispatching Commodore Perry to Open Japan & 1850 Compromise Legislation",
@@ -1235,7 +1235,7 @@ export const usPresidents: Leader[] = [
       {
         "titleJa": "ペリー提督日本派遣（浦賀来航・開国）と1850年の妥協成立による内戦回避",
         "titleEn": "Dispatching Commodore Perry to Open Japan & 1850 Compromise Legislation",
-        "descriptionJa": "マシュー・ペリー艦隊を日本へ派遣し日米和親条約・日本の開国を主導。カリフォルニア自由州加盟など「1850年の妥協」を成立させ内戦を回避。",
+        "descriptionJa": "マシュー・ペリー艦隊を日本へ派遣し日本の開国への道を開いた。カリフォルニア自由州加盟など「1850年の妥協」を成立させ内戦を回避。",
         "descriptionEn": "Dispatched Commodore Perry to successfully open trade with Japan and signed the Compromise of 1850 to stave off early civil war.",
         "source": "ロバート・レイバック『ミラード・フィルモア』"
       }
@@ -1411,7 +1411,7 @@ export const usPresidents: Leader[] = [
     "summaryJa": "生涯独身の唯一の大統領。ドレッド・スコット判決を支持し南部諸州の連邦離脱を阻止できず南北戦争勃発を招いた。",
     "summaryEn": "Sole lifelong bachelor President; failed to prevent Southern secession leading directly to Civil War.",
     "keyAchievementsJa": [
-      "外交官としての卓越した経験と太平洋大西洋海底電信ケーブル開通",
+      "外交官としての卓越した経験と大西洋横断海底電信ケーブル開通",
       "英露公使を歴任した熟練の外交官。ブキャナン政権下で初の大西洋横断海底電信ケーブルが開通し、英国ヴィクトリア女王との親電交換に成功。"
     ],
     "keyAchievementsEn": [
@@ -1420,7 +1420,7 @@ export const usPresidents: Leader[] = [
     ],
     "positiveAspects": [
       {
-        "titleJa": "外交官としての卓越した経験と太平洋大西洋海底電信ケーブル開通",
+        "titleJa": "外交官としての卓越した経験と大西洋横断海底電信ケーブル開通",
         "titleEn": "Distinguished Diplomatic Career & First Transatlantic Telegraph Cable",
         "descriptionJa": "英露公使を歴任した熟練の外交官。ブキャナン政権下で初の大西洋横断海底電信ケーブルが開通し、英国ヴィクトリア女王との親電交換に成功。",
         "descriptionEn": "Leveraged deep diplomatic experience in Europe and celebrated the first successful transatlantic telegraph cable connecting the US and Britain.",
@@ -1455,8 +1455,8 @@ export const usPresidents: Leader[] = [
         "year": "1860",
         "titleJa": "南部諸州の合衆国脱退・アメリカ連合国結成",
         "titleEn": "Southern States Secede & Confederacy Formed",
-        "descriptionJa": "リンカン当選を受けサウスカロライナなど南部11州が脱退を宣言しアメリカ連合国（南軍）を結成。",
-        "descriptionEn": "South Carolina and 10 southern states seceded from the Union, forming Confederate States of America."
+        "descriptionJa": "リンカン当選を受けサウスカロライナ州を皮切りにブキャナン在任中に南部7州が脱退しアメリカ連合国（南軍）を結成（のち計11州）。",
+        "descriptionEn": "Following Lincoln's election, South Carolina and six other southern states seceded before his term ended (eventually 11), forming the Confederate States of America."
       }
     ],
     "sources": [
@@ -1545,7 +1545,7 @@ export const usPresidents: Leader[] = [
         "year": "1862",
         "titleJa": "ホームステッド法・太平洋鉄道法制定",
         "titleEn": "Homestead Act & Pacific Railway Act",
-        "descriptionJa": "西武開拓者へ160エーカーの国有地を無償払い下げ、最初の大陸横断鉄道建設を承認。",
+        "descriptionJa": "西部開拓者へ160エーカーの国有地を無償払い下げ、最初の大陸横断鉄道建設を承認。",
         "descriptionEn": "Granted 160 acres of western public land to settlers and chartered the Transcontinental Railroad."
       },
       {
@@ -2108,8 +2108,8 @@ export const usPresidents: Leader[] = [
       "weightNoteEn": "Documented approx. 118 kg in presidential medical records",
       "weightSource": "米国議会図書館・大統領図書館公式記録"
     },
-    "summaryJa": "史上唯一の「連続しない2期」を務めた大統領の第1期（第22代）。徹底した拒否権行使で財政支出を抑制した清潔な指導者。",
-    "summaryEn": "First term of the only President to serve two non-consecutive terms; known for relentless honesty and fiscal vetoes.",
+    "summaryJa": "史上初の「連続しない2期」を務めた大統領の第1期（第22代）。徹底した拒否権行使で財政支出を抑制した清潔な指導者。",
+    "summaryEn": "First term of the first President to serve two non-consecutive terms; known for relentless honesty and fiscal vetoes.",
     "keyAchievementsJa": [
       "州間通商委員会（ICC）創設による鉄道独占規制と清潔な拒否権政治",
       "鉄道会社の不当運賃を規制する連邦機関ICCを創設。不正年金法案など数百件の法案に拒否権を行使し財政規律と清潔な政権運営を貫いた。"
@@ -2249,9 +2249,9 @@ export const usPresidents: Leader[] = [
         "descriptionEn": "Enacted record 49.5% tariff; US cavalry massacred over 250 Lakota at Wounded Knee, ending Indian Wars."
       },
       {
-        "year": "1890",
+        "year": "1891",
         "titleJa": "森林保護区法制定（国立森林保護区の創設）",
-        "titleEn": "Forest Reserve Act of 1890",
+        "titleEn": "Forest Reserve Act of 1891",
         "descriptionJa": "連邦政府が公有地を国立森林保護区として恒久的に保護する権限を確立。",
         "descriptionEn": "Empowered president to set aside public forested lands as permanent federal nature reserves."
       }
@@ -2302,8 +2302,8 @@ export const usPresidents: Leader[] = [
       "weightNoteEn": "Documented approx. 118 kg in presidential medical records",
       "weightSource": "米国議会図書館・大統領図書館公式記録"
     },
-    "summaryJa": "史上唯一の「連続しない2期」を務めた大統領の第2期（第24代）。1893年恐慌下で金本位制を死守。",
-    "summaryEn": "Second term of the only President to serve two non-consecutive terms; defended gold standard during 1893 Panic.",
+    "summaryJa": "史上初の「連続しない2期」を務めた大統領の第2期（第24代）。1893年恐慌下で金本位制を死守。",
+    "summaryEn": "Second term of the first President to serve two non-consecutive terms; defended gold standard during 1893 Panic.",
     "keyAchievementsJa": [
       "シャーマン銀購入法の廃止と金本位制・合衆国通貨信用の死守",
       "1893年恐慌の中で金準備流出を防ぐため銀購入法を撤廃し、J.P.モルガンらと協調して金を調達し合衆国ドルの信用を死守した。"
@@ -2749,7 +2749,7 @@ export const usPresidents: Leader[] = [
     "keyEvents": [
       {
         "year": "1913",
-        "titleJa": "連邦準備制度（FRB）創設 & クレイトン反トラスト法",
+        "titleJa": "連邦準備制度（FRB）創設 & クレイトン反トラスト法（1914年）",
         "titleEn": "Federal Reserve Act & Clayton Antitrust Act",
         "descriptionJa": "連邦準備法により12の中央銀行とFRBを設置し近代金融体制を確立。独占規制を大幅強化。",
         "descriptionEn": "Created modern central banking Federal Reserve System and outlawed predatory corporate practices."
@@ -2779,7 +2779,7 @@ export const usPresidents: Leader[] = [
         "year": "1919",
         "titleJa": "ベルサイユ講和条約調印 & 憲法修正第18条（禁酒法）",
         "titleEn": "Treaty of Versailles & 18th Amendment (Prohibition)",
-        "descriptionJa": "パリ講和会議を主導（ノーベル平和賞受賞）。酒類の製造・販売・輸送を禁じる禁酒法が発効。",
+        "descriptionJa": "パリ講和会議を主導（ノーベル平和賞受賞）。酒類の製造・販売・輸送を禁じる禁酒法が批准（翌1920年発効）。",
         "descriptionEn": "Negotiated Versailles Peace Treaty and League Covenant; nationwide ban on alcoholic beverages enacted."
       },
       {
@@ -2936,8 +2936,8 @@ export const usPresidents: Leader[] = [
     "summaryJa": "「沈黙のカル」。小さな政府と減税政策で「狂騒の20年代」の経済的繁栄を実現。先住民族に市民権を付与。",
     "summaryEn": "Quiet, small-government conservative who presided over Roaring Twenties economic boom; granted Native Americans citizenship.",
     "keyAchievementsJa": [
-      "「狂騒の20年代」の大繁栄、インディアン市民権法制定と国家債務半減",
-      "「小さな政府」と減税・規制緩和で空前の経済成長を達成。全先住民族に米市民権を付与し、連邦債務を3分の1削減した。"
+      "「狂騒の20年代」の大繁栄、インディアン市民権法制定と大幅な連邦債務削減",
+      "「小さな政府」と減税・規制緩和で空前の経済成長を達成。全先住民族に米市民権を付与し、連邦債務を約4分の1削減した（第一次大戦後ピーク比で約3分の1削減）。"
     ],
     "keyAchievementsEn": [
       "Presiding Over Roaring Twenties Boom, Indian Citizenship Act & Debt Cut",
@@ -2945,11 +2945,11 @@ export const usPresidents: Leader[] = [
     ],
     "positiveAspects": [
       {
-        "titleJa": "「狂騒の20年代」の大繁栄、インディアン市民権法制定と国家債務半減",
+        "titleJa": "「狂騒の20年代」の大繁栄、インディアン市民権法制定と大幅な連邦債務削減",
         "titleEn": "Presiding Over Roaring Twenties Boom, Indian Citizenship Act & Debt Cut",
-        "descriptionJa": "「小さな政府」と減税・規制緩和で空前の経済成長を達成。全先住民族に米市民権を付与し、連邦債務を3分の1削減した。",
+        "descriptionJa": "「小さな政府」と減税・規制緩和で空前の経済成長を達成。全先住民族に米市民権を付与し、連邦債務を約4分の1削減した（第一次大戦後ピーク比で約3分の1削減）。",
         "descriptionEn": "Presided over the immense economic prosperity of the Roaring Twenties, slashed the national debt, and granted US citizenship to all Native Americans.",
-        "source": "アミラティ・シュレーズ『クーリッジ』"
+        "source": "アミティ・シュレーズ『クーリッジ』"
       }
     ],
     "negativeAspects": [
@@ -3061,7 +3061,7 @@ export const usPresidents: Leader[] = [
     "keyEvents": [
       {
         "year": "1929",
-        "titleJa": "ウォール街大暴落（暗黒の木曜日・大恐慌勃発）",
+        "titleJa": "ウォール街大暴落（暗黒の火曜日・大恐慌勃発）",
         "titleEn": "Wall Street Crash of 1929 (Black Tuesday)",
         "descriptionJa": "10月29日ニューヨーク株式市場が大暴落。連鎖的銀行破綻と未曾有の世界恐慌が世界を直撃。",
         "descriptionEn": "Stock market crashed on Black Tuesday, wiping out fortunes and launching the Great Depression."
@@ -3193,7 +3193,7 @@ export const usPresidents: Leader[] = [
       },
       {
         "year": "1945",
-        "titleJa": "ヤルタ会談 & ルーズベルト大統領急死（4期目）",
+        "titleJa": "ヤルタ会談 & ローズヴェルト大統領急死（4期目）",
         "titleEn": "Yalta Conference & Sudden Death of FDR",
         "descriptionJa": "チャーチル・スターリンと戦後欧州秩序を協議。4期目就任直後の4月12日、脳出血で急逝。",
         "descriptionEn": "Shaped post-war world order with Churchill and Stalin; died of cerebral hemorrhage at Warm Springs."
@@ -3311,7 +3311,7 @@ export const usPresidents: Leader[] = [
       },
       {
         "year": "1950",
-        "titleJa": "朝鮮戦争参戦 & マッカーサー総司令官解任",
+        "titleJa": "朝鮮戦争参戦 & マッカーサー総司令官解任（1951年）",
         "titleEn": "Korean War Intervention & MacArthur Relieved",
         "descriptionJa": "国連軍として米軍を朝鮮半島へ派遣。中国本土爆撃を主張するマッカーサー司令官を文民統制で更迭。",
         "descriptionEn": "Deployed troops under UN flag; dismissed General MacArthur over strategic insubordination."
@@ -3597,9 +3597,9 @@ export const usPresidents: Leader[] = [
     "partyOrFactionJa": "民主党",
     "partyOrFactionEn": "Democratic Party",
     "physicalStats": {
-      "heightCm": 193,
-      "heightNoteJa": "公式身体記録に基づく（193cm）",
-      "heightNoteEn": "Documented 193 cm in White House historical records",
+      "heightCm": 192,
+      "heightNoteJa": "公式身体記録に基づく（192cm）",
+      "heightNoteEn": "Documented 192 cm in White House historical records",
       "heightSource": "米国国立公文書館（NARA）・ホワイトハウス歴史協会",
       "weightKg": 100,
       "weightNoteJa": "大統領就任時記録（約100kg）",
@@ -3924,9 +3924,9 @@ export const usPresidents: Leader[] = [
     "imageCaptionJa": "ジミー・カーター 公式大統領肖像",
     "imageCaptionEn": "Official Portrait of President Jimmy Carter",
     "birthDate": "1924-10-01",
-    "deathDate": null,
+    "deathDate": "2024-12-29",
     "inaugurationAge": 52,
-    "deathAge": null,
+    "deathAge": 100,
     "birthPlaceJa": "ジョージア州 プレーンズ",
     "birthPlaceEn": "Plains, Georgia",
     "reignStart": "1977-01-20",
@@ -3946,7 +3946,7 @@ export const usPresidents: Leader[] = [
       "weightNoteEn": "Documented approx. 68 kg in presidential medical records",
       "weightSource": "米国議会図書館・大統領図書館公式記録"
     },
-    "summaryJa": "人権外交を掲げエジプト・イスラエル間のキャンプ・デービッド合意を仲介。退任後の人道支援でノーベル平和賞受賞。100歳超の最高齢存命。",
+    "summaryJa": "人権外交を掲げエジプト・イスラエル間のキャンプ・デービッド合意を仲介。退任後の人道支援でノーベル平和賞受賞。享年100歳の歴代最長寿大統領。",
     "summaryEn": "Human rights advocate who brokered Camp David Accords; awarded Nobel Peace Prize for post-presidency diplomacy.",
     "keyAchievementsJa": [
       "キャンプ・デービッド合意（中東和平仲介）とパナマ運河返還条約",
@@ -4516,7 +4516,7 @@ export const usPresidents: Leader[] = [
       "weightSource": "米国議会図書館・大統領図書館公式記録"
     },
     "summaryJa": "合衆国史上初のアフリカ系大統領。「核なき世界」演説でノーベル平和賞受賞。オバマケア（医療保険改革）とパリ協定を成立。",
-    "summaryEn": "First African American President; passed the Affordable Care Act (Obamacare), legalized gay marriage, won Nobel Peace Prize.",
+    "summaryEn": "First African American President; passed the Affordable Care Act (Obamacare), supported marriage equality, won Nobel Peace Prize.",
     "keyAchievementsJa": [
       "医療保険改革法（オバマケア）成立、パリ気候協定調印とビンラディン殺害",
       "初のアフリカ系大統領として2000万人の無保険者を救うオバマケアを制定。ビンラディン殺害、パリ協定調印（ノーベル平和賞受賞）。"
@@ -4569,7 +4569,7 @@ export const usPresidents: Leader[] = [
         "year": "2014",
         "titleJa": "キューバとの国交正常化発表（54年ぶりの歴史的転換）",
         "titleEn": "Restoration of Diplomatic Ties with Cuba",
-        "descriptionJa": "冷戦以来半世紀以上断絶していたキューバとの外交関係を回復し大使館を再開。ハバナ訪問。",
+        "descriptionJa": "冷戦以来半世紀以上断絶していたキューバとの外交関係を回復し翌2015年に大使館を再開、2016年にハバナ訪問。",
         "descriptionEn": "Announced historic rapprochement with Havana, ending 54 years of Cold War diplomatic freeze."
       },
       {
@@ -4751,7 +4751,7 @@ export const usPresidents: Leader[] = [
       "weightNoteEn": "Documented approx. 80 kg in presidential medical records",
       "weightSource": "米国議会図書館・大統領図書館公式記録"
     },
-    "summaryJa": "就任時最高齢（78歳）。超党派インフラ投資法、インフレ抑制法（IRA）、CHIPS法を成立させ、NATO結束を主導。",
+    "summaryJa": "初就任時最高齢（当時78歳）。超党派インフラ投資法、インフレ抑制法（IRA）、CHIPS法を成立させ、NATO結束を主導。",
     "summaryEn": "Passed bipartisan Infrastructure Law, Inflation Reduction Act, and CHIPS Act while reinforcing NATO against Russian invasion.",
     "keyAchievementsJa": [
       "超党派インフラ投資法・インフレ抑制法（IRA）・CHIPS法の成立とNATO強化",
@@ -4784,7 +4784,7 @@ export const usPresidents: Leader[] = [
         "year": "2021",
         "titleJa": "バイデン大統領就任・米救済計画（1.9兆ドル） & パリ協定復帰",
         "titleEn": "Inauguration, $1.9T American Rescue Plan & Paris Accord",
-        "descriptionJa": "78歳で最高齢就任。1.9兆ドルのコロナ対策法を成立させ、パリ協定・WHOへ即座に復帰。",
+        "descriptionJa": "78歳で当時最高齢就任。1.9兆ドルのコロナ対策法を成立させ、パリ協定・WHOへ即座に復帰。",
         "descriptionEn": "Took office at age 78; signed $1.9T COVID relief act and immediately rejoined Paris Climate Agreement and WHO."
       },
       {
@@ -4861,7 +4861,7 @@ export const usPresidents: Leader[] = [
     "birthPlaceEn": "New York City",
     "reignStart": "2025-01-20",
     "reignEnd": "現職",
-    "reignDays": 585,
+    "reignDays": 689,
     "eraNameJa": "現代（現職）",
     "eraNameEn": "Trump 2nd Term (Incumbent)",
     "partyOrFactionJa": "共和党",

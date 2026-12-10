@@ -141,7 +141,7 @@ export const quizQuestions: QuizQuestion[] = [
     "id": "q-5",
     "category": "tokugawa_shogun",
     "questionType": "quote_or_event",
-    "questionJa": "1867年10月、二条城にて「大政奉還」を決断し、政権を朝廷に返上して江戸幕府260年の歴史に幕を閉じた徳川最後の将軍は誰でしょう？",
+    "questionJa": "1867年11月（旧暦10月）、二条城にて「大政奉還」を決断し、政権を朝廷に返上して江戸幕府260年の歴史に幕を閉じた徳川最後の将軍は誰でしょう？",
     "questionEn": "Which 15th and final Tokugawa Shogun enacted the 'Taisei Hokan' at Nijo Castle in 1867, peacefully returning sovereign authority to the Emperor?",
     "options": [
       {
@@ -166,8 +166,8 @@ export const quizQuestions: QuizQuestion[] = [
       }
     ],
     "correctLeaderId": "tokugawa-15",
-    "explanationJa": "第15代将軍・徳川慶喜は1867年10月14日、二条城で大政奉還を上奏。徳川幕府を終焉させ、明治維新への扉を開きました。",
-    "explanationEn": "The 15th Shogun Tokugawa Yoshinobu relinquished governing authority to Emperor Meiji on October 14, 1867 at Nijo Castle, concluding over 260 years of Tokugawa rule.",
+    "explanationJa": "第15代将軍・徳川慶喜は1867年11月9日（旧暦10月14日）、二条城で大政奉還を上奏。徳川幕府を終焉させ、明治維新への扉を開きました。",
+    "explanationEn": "The 15th Shogun Tokugawa Yoshinobu relinquished governing authority to Emperor Meiji on November 9, 1867 (lunar Oct 14) at Nijo Castle, concluding over 260 years of Tokugawa rule.",
     "sourceNoteJa": "渋沢栄一編『徳川慶喜公伝』",
     "sourceNoteEn": "Prince Tokugawa Yoshinobu Chronicles"
   },
@@ -209,8 +209,8 @@ export const quizQuestions: QuizQuestion[] = [
     "id": "q-7",
     "category": "tokugawa_shogun",
     "questionType": "physical",
-    "questionJa": "東京・芝の増上寺徳川将軍家墓地改葬時の東京大学・鈴木尚教授らによる遺骨発掘調査において、科学的に実測された身長記録（160.0cm）が存在する将軍はどれでしょう？",
-    "questionEn": "Which shogun has a scientifically verified height measurement (160.0 cm) resulting from the historical Zojoji skeletal excavation led by Prof. Hisashi Suzuki?",
+    "questionJa": "東京・芝の増上寺徳川将軍家墓地改葬時の東京大学・鈴木尚教授らによる遺骨発掘調査において、科学的に実測された身長記録（160.6cm）が存在する将軍はどれでしょう？",
+    "questionEn": "Which shogun has a scientifically verified height measurement (160.6 cm) resulting from the historical Zojoji skeletal excavation led by Prof. Hisashi Suzuki?",
     "options": [
       {
         "leaderId": "tokugawa-6",
@@ -234,8 +234,8 @@ export const quizQuestions: QuizQuestion[] = [
       }
     ],
     "correctLeaderId": "tokugawa-6",
-    "explanationJa": "増上寺に埋葬された6代家宣、7代家継、9代家重、12代家慶、14代家茂らの遺骨は科学調査され、6代家宣は四肢骨から160.0cmと精密に計測されました。",
-    "explanationEn": "The skeletal remains of shoguns buried at Zojoji (6th Ienobu, 7th Ietsugu, 9th Ieshige, 12th Ieyoshi, 14th Iemochi) were scientifically measured, confirming Ienobu at exactly 160.0 cm.",
+    "explanationJa": "増上寺に埋葬された2代秀忠、6代家宣、7代家継、9代家重、12代家慶、14代家茂らの遺骨は科学調査され、6代家宣は四肢骨から160.6cmと精密に計測されました。",
+    "explanationEn": "The skeletal remains of shoguns buried at Zojoji (2nd Hidetada, 6th Ienobu, 7th Ietsugu, 9th Ieshige, 12th Ieyoshi, 14th Iemochi) were scientifically measured, confirming Ienobu at exactly 160.6 cm.",
     "sourceNoteJa": "鈴木尚編『増上寺徳川将軍墓とその遺品・遺体』東京大学出版会",
     "sourceNoteEn": "University of Tokyo Press 'The Graves of the Tokugawa Shoguns at Zojoji'"
   },
@@ -270,8 +270,8 @@ export const quizQuestions: QuizQuestion[] = [
     "correctLeaderId": "us-pres-32",
     "explanationJa": "フランクリン・D・ローズヴェルトは大恐慌と第二次世界大戦を指導し、米史上唯一4選（1933〜1945年）されました。この後に憲法修正第22条で2期制限が制定されました。",
     "explanationEn": "Franklin D. Roosevelt was elected to four terms (1933–1945) navigating the Great Depression and WWII, leading to the 22nd Amendment limiting presidents to two terms.",
-    "sourceNoteJa": "FDR Presidential Library Archives",
-    "sourceNoteEn": "National Archives & Records Administration"
+    "sourceNoteJa": "米国国立公文書館（NARA）・FDR大統領図書館アーカイブ",
+    "sourceNoteEn": "National Archives & Records Administration / FDR Presidential Library Archives"
   },
   {
     "id": "q-9",
@@ -296,7 +296,7 @@ export const quizQuestions: QuizQuestion[] = [
         "textEn": "Kiyoura Keigo"
       },
       {
-        "leaderId": "jp-pm-27",
+        "leaderId": "jp-pm-26",
         "textJa": "田中 義一",
         "textEn": "Tanaka Giichi"
       }
@@ -304,8 +304,8 @@ export const quizQuestions: QuizQuestion[] = [
     "correctLeaderId": "jp-pm-19",
     "explanationJa": "原敬は盛岡藩出身で、爵位を辞退し続け衆議院第一党の政友会を率いて本格的な政党内閣を組織。「平民宰相」と称賛されました。",
     "explanationEn": "Takashi Hara declined aristocratic titles to form Japan's first full-fledged party cabinet as leader of the Rikken Seiyukai, earning the moniker 'Commoner Prime Minister'.",
-    "sourceNoteJa": "『原敬日記』岩波書店",
-    "sourceNoteEn": "Hara Takashi Diaries, Iwanami Shoten"
+    "sourceNoteJa": "『原敬日記』福村出版",
+    "sourceNoteEn": "Hara Takashi Diaries, Fukumura Shuppan"
   },
   {
     "id": "q-10",
@@ -398,8 +398,8 @@ export const quizQuestions: QuizQuestion[] = [
         "textEn": "Inukai Tsuyoshi"
       },
       {
-        "leaderId": "jp-pm-26",
-        "textJa": "若槻 礼次郎",
+        "leaderId": "jp-pm-25",
+        "textJa": "若槻 禮次郎",
         "textEn": "Wakatsuki Reijiro"
       }
     ],
@@ -451,7 +451,7 @@ export const quizQuestions: QuizQuestion[] = [
     "questionEn": "Which Prime Minister launched the 'Income Doubling Plan', opened the Tokaido Shinkansen, and hosted the 1964 Tokyo Olympics?",
     "options": [
       {
-        "leaderId": "jp-pm-57",
+        "leaderId": "jp-pm-56",
         "textJa": "岸 信介",
         "textEn": "Kishi Nobusuke"
       },
@@ -472,8 +472,8 @@ export const quizQuestions: QuizQuestion[] = [
       }
     ],
     "correctLeaderId": "jp-pm-58",
-    "explanationJa": "池田勇人首相は「寛容と忍耐」を掲げて経済政策に注力。10年間で国民所得を2倍にする計画をわずか4年余りで達成し、新幹線開業と東京五輪を完遂しました。",
-    "explanationEn": "Prime Minister Hayato Ikeda championed the Income Doubling Plan, doubling the Japanese economy within 4 years while inaugurating the Bullet Train and 1964 Tokyo Games.",
+    "explanationJa": "池田勇人首相は「寛容と忍耐」を掲げて経済政策に注力。10年間で国民所得を2倍にする計画を掲げ、実質GNPを約4年余り、1人当たり実質国民所得も約7年で倍増させ、新幹線開業と東京五輪を完遂しました。",
+    "explanationEn": "Prime Minister Hayato Ikeda championed the Income Doubling Plan, doubling real GNP in roughly 4 years and real per-capita national income in about 7 years while inaugurating the Bullet Train and 1964 Tokyo Games.",
     "sourceNoteJa": "経済企画庁『国民所得倍増計画』",
     "sourceNoteEn": "Economic Planning Agency of Japan"
   },
@@ -508,7 +508,7 @@ export const quizQuestions: QuizQuestion[] = [
     "correctLeaderId": "tokugawa-5",
     "explanationJa": "第5代将軍・徳川綱吉は儒教・仏教の精神に基づき生類憐みの令を発布。過度な厳罰が批判された一方、殺伐とした戦国遺風を根絶する道徳化政策として再評価されています。",
     "explanationEn": "The 5th Shogun Tokugawa Tsunayoshi issued animal protection edicts reflecting Confucian compassion, transforming samurai warrior culture into civil rule.",
-    "sourceNoteJa": "辻達也『徳川綱吉』吉川弘文館",
+    "sourceNoteJa": "塚本学『徳川綱吉』吉川弘文館",
     "sourceNoteEn": "Yoshikawa Kobunkan Biographical Series"
   },
   {
@@ -587,7 +587,7 @@ export const quizQuestions: QuizQuestion[] = [
     "questionEn": "Which Prime Minister was historically the shortest in recorded physical stats (approx. 153 cm) and famously said 'If we talk, you will understand' during the May 15 Incident?",
     "options": [
       {
-        "leaderId": "jp-pm-28",
+        "leaderId": "jp-pm-27",
         "textJa": "濱口 雄幸",
         "textEn": "Hamaguchi Osachi"
       },
@@ -701,7 +701,7 @@ export const quizQuestions: QuizQuestion[] = [
       {
         "leaderId": "jp-pm-75",
         "textJa": "宇野 宗佑",
-        "textEn": "Uno Sosuke"
+        "textEn": "Uno Sousuke"
       },
       {
         "leaderId": "jp-pm-76",
@@ -753,8 +753,8 @@ export const quizQuestions: QuizQuestion[] = [
     "id": "q-23",
     "category": "japan_prime_minister",
     "questionType": "achievement",
-    "questionJa": "「非核三原則」の提唱と1972年5月の「沖縄返還」を成し遂げ、日本人として唯一ノーベル平和賞を受賞した首相は誰でしょう？",
-    "questionEn": "Which Prime Minister declared the 'Three Non-Nuclear Principles', achieved the 1972 Okinawa Reversion, and became Japan's only Nobel Peace Prize laureate?",
+    "questionJa": "「非核三原則」の提唱と1972年5月の「沖縄返還」を成し遂げ、日本の首相として唯一ノーベル平和賞を受賞した人物は誰でしょう？",
+    "questionEn": "Which Prime Minister declared the 'Three Non-Nuclear Principles', achieved the 1972 Okinawa Reversion, and became Japan's only Prime Minister to win the Nobel Peace Prize?",
     "options": [
       {
         "leaderId": "jp-pm-58",
@@ -798,7 +798,7 @@ export const quizQuestions: QuizQuestion[] = [
       {
         "leaderId": "jp-pm-43",
         "textJa": "東久邇宮 稔彦王",
-        "textEn": "Prince Naruhiko Higashikuni"
+        "textEn": "Higashikuni Naruhiko"
       },
       {
         "leaderId": "jp-pm-44",
@@ -855,8 +855,8 @@ export const quizQuestions: QuizQuestion[] = [
     "id": "q-26",
     "category": "tokugawa_shogun",
     "questionType": "quote_or_event",
-    "questionJa": "1853年6月、マシュー・ペリー率いるアメリカ東インド艦隊（黒船）が浦賀に来航した際、在任していた徳川第12代将軍は誰でしょう？",
-    "questionEn": "Who was the 12th Tokugawa Shogun in office when Commodore Matthew Perry's Black Ships arrived in Uraga in June 1853?",
+    "questionJa": "1853年7月（旧暦6月）、マシュー・ペリー率いるアメリカ東インド艦隊（黒船）が浦賀に来航した際、在任していた徳川第12代将軍は誰でしょう？",
+    "questionEn": "Who was the 12th Tokugawa Shogun in office when Commodore Matthew Perry's Black Ships arrived in Uraga in July 1853?",
     "options": [
       {
         "leaderId": "tokugawa-11",
@@ -991,8 +991,8 @@ export const quizQuestions: QuizQuestion[] = [
     "id": "q-30",
     "category": "tokugawa_shogun",
     "questionType": "physical",
-    "questionJa": "増上寺の遺骨調査において、成人将軍の中で最も小柄（推定身長約150cm）で、歯の残存状況や骨格から極めて繊細な体格であったことが判明した第13代将軍は誰でしょう？",
-    "questionEn": "Which 13th Shogun was scientifically identified in skeletal excavation studies as the shortest adult shogun at approx. 150 cm?",
+    "questionJa": "岡崎・大樹寺の等身大位牌から身長約149.9cmと伝わり、開国期の日米和親条約・日米修好通商条約締結の時期に在職した第13代将軍（篤姫の夫）は誰でしょう？",
+    "questionEn": "Which 13th Tokugawa Shogun (husband of Princess Atsu), estimated at approx. 149.9 cm from his life-sized mortuary tablet at Daiju-ji, presided over the opening of Japan and the 1854/1858 US-Japan treaties?",
     "options": [
       {
         "leaderId": "tokugawa-11",
@@ -1016,10 +1016,10 @@ export const quizQuestions: QuizQuestion[] = [
       }
     ],
     "correctLeaderId": "tokugawa-13",
-    "explanationJa": "第13代将軍・徳川家定（篤姫の夫）の遺骨測定では身長149.9cmと算出され、江戸後期将軍の体格的特徴を示す重要な人類学的資料となっています。",
-    "explanationEn": "The 13th Shogun Tokugawa Iesada was measured at approx. 149.9 cm from skeletal remains at Zojoji, providing valuable anthropological data on Edo shoguns.",
-    "sourceNoteJa": "鈴木尚『骨は語る 徳川将軍・大名・庶民の骨』東京大学出版会",
-    "sourceNoteEn": "University of Tokyo Anthropological Studies"
+    "explanationJa": "第13代将軍・徳川家定（篤姫の夫）は上野・寛永寺に埋葬されており、大樹寺の等身大位牌の寸法から身長約149.9cmと伝わります。病弱ながら激動の開国期を担いました。",
+    "explanationEn": "The 13th Shogun Tokugawa Iesada (buried at Kan'ei-ji) is estimated at approx. 149.9 cm based on his life-sized mortuary tablet at Daiju-ji Temple. Despite frail health, he oversaw the historic opening of Japan.",
+    "sourceNoteJa": "大樹寺等身大位牌寸法記録・『続徳川実紀』温恭院殿御実紀",
+    "sourceNoteEn": "Daiju-ji Temple Mortuary Tablet Records / Zoku Tokugawa Jikki"
   },
   {
     "id": "q-31",
@@ -1086,8 +1086,8 @@ export const quizQuestions: QuizQuestion[] = [
     "correctLeaderId": "jp-pm-52",
     "explanationJa": "鳩山一郎首相はソ連との国交回復を成し遂げ、1956年12月18日、日本の国際連合加盟を実現させて戦後外交の重要マイルストーンを築きました。",
     "explanationEn": "Prime Minister Ichiro Hatoyama restored diplomatic ties with the Soviet Union in 1956, securing Japan's unanimous entry into the United Nations.",
-    "sourceNoteJa": "国連総会決議第1111号（日本の国連加盟）",
-    "sourceNoteEn": "United Nations General Assembly Resolution 1111"
+    "sourceNoteJa": "国連総会決議第1113号（日本の国連加盟）",
+    "sourceNoteEn": "United Nations General Assembly Resolution 1113"
   },
   {
     "id": "q-33",
@@ -1188,8 +1188,8 @@ export const quizQuestions: QuizQuestion[] = [
     "correctLeaderId": "tokugawa-11",
     "explanationJa": "第11代将軍・徳川家斉は1787年から1837年まで丸50年間にわたり将軍職に在任。松平定信による寛政の改革や化政文化の最盛期を統治しました。",
     "explanationEn": "The 11th Shogun Tokugawa Ienari reigned for 50 full years (1787–1837), presiding over the Kansei Reforms and the zenith of the vibrant Kasei culture.",
-    "sourceNoteJa": "『徳川実紀』浚明院殿御実紀",
-    "sourceNoteEn": "Tokugawa Jikki Historical Chronicles"
+    "sourceNoteJa": "『続徳川実紀』文恭院殿御実紀",
+    "sourceNoteEn": "Zoku Tokugawa Jikki (Bunkyo-in Chronicles)"
   },
   {
     "id": "q-36",
@@ -1243,12 +1243,12 @@ export const quizQuestions: QuizQuestion[] = [
         "textEn": "Takahashi Korekiyo"
       },
       {
-        "leaderId": "jp-pm-27",
+        "leaderId": "jp-pm-26",
         "textJa": "田中 義一",
         "textEn": "Tanaka Giichi"
       },
       {
-        "leaderId": "jp-pm-28",
+        "leaderId": "jp-pm-27",
         "textJa": "濱口 雄幸",
         "textEn": "Hamaguchi Osachi"
       }
@@ -1263,8 +1263,8 @@ export const quizQuestions: QuizQuestion[] = [
     "id": "q-38",
     "category": "us_president",
     "questionType": "term",
-    "questionJa": "極寒の雨中で歴代最長2時間の就任演説を行った後に肺炎を発症し、就任からわずか31日で病没した「米史上最も短い大統領」は誰でしょう？",
-    "questionEn": "Which US President gave the longest inaugural address in history in freezing rain and died of pneumonia just 31 days later, serving the shortest presidency?",
+    "questionJa": "極寒の曇天の下で歴代最長2時間の就任演説を行った後に肺炎を発症し、就任からわずか31日で病没した「米史上最も短い大統領」は誰でしょう？",
+    "questionEn": "Which US President gave the longest inaugural address in history in freezing weather and died of pneumonia just 31 days later, serving the shortest presidency?",
     "options": [
       {
         "leaderId": "us-pres-8",
@@ -1628,7 +1628,7 @@ export const quizQuestions: QuizQuestion[] = [
       }
     ],
     "correctLeaderId": "us-pres-5",
-    "explanationJa": "第5代ジェームズ・モンロー大統領が年頭教書で発表した「モンロー主義（モンロー宣言）」は、以後100年以上にわたりアメリカの外交基本方針となりました。",
+    "explanationJa": "第5代ジェームズ・モンロー大統領が年次教書で発表した「モンロー主義（モンロー宣言）」は、以後100年以上にわたりアメリカの外交基本方針となりました。",
     "explanationEn": "President James Monroe proclaimed the Monroe Doctrine in 1823, warning European powers against interfering in the sovereign affairs of the Americas.",
     "sourceNoteJa": "米国議会図書館 モンロー教書原本",
     "sourceNoteEn": "Library of Congress Monroe Doctrine Record"
@@ -1832,7 +1832,7 @@ export const quizQuestions: QuizQuestion[] = [
       }
     ],
     "correctLeaderId": "tokugawa-7",
-    "explanationJa": "第7代将軍・徳川家継は満3歳（数え4歳）で就任しましたが、満6歳で急性肺炎のため早世しました。これにより秀忠以来の徳川宗家直系男子が断絶し、紀州徳川家から吉宗が迎えられることとなりました。",
+    "explanationJa": "第7代将軍・徳川家継は満3歳（数え5歳）で将軍宣下を受けましたが、満6歳で風邪（感冒）をこじらせ早世しました。これにより秀忠以来の徳川宗家直系男子が断絶し、紀州徳川家から吉宗が迎えられることとなりました。",
     "explanationEn": "The 7th Shogun, Tokugawa Ietsugu, assumed office at age 3 and passed away at age 6 from pneumonia, bringing an end to the direct shogunal bloodline and leading to Yoshimune's accession from the Kishu branch.",
     "sourceNoteJa": "『徳川実紀』有章院殿御実紀",
     "sourceNoteEn": "Tokugawa Jikki Records of Shogun Ietsugu"
@@ -1868,7 +1868,7 @@ export const quizQuestions: QuizQuestion[] = [
     "correctLeaderId": "tokugawa-14",
     "explanationJa": "第14代将軍・徳川家茂は13歳で就任後、皇女和宮と政略結婚を結び公武合体を推進。自ら長州征伐の陣頭指揮を執るなど誠実で聡明な人柄から、勝海舟ら多くの幕臣に深く追悼されました。",
     "explanationEn": "The 14th Shogun, Tokugawa Iemochi, married Princess Kazunomiya to unify imperial and shogunal prestige. Beloved by retainers like Katsu Kaishu for his intelligence, he died young during the Choshu expedition.",
-    "sourceNoteJa": "勝海舟『氷川清話』・『徳川実紀』",
+    "sourceNoteJa": "勝海舟『氷川清話』・『続徳川実紀』昭徳院殿御実紀",
     "sourceNoteEn": "Katsu Kaishu 'Hikawa Seiwa' & Bakumatsu Archival Documents"
   },
   {
@@ -1900,7 +1900,7 @@ export const quizQuestions: QuizQuestion[] = [
       }
     ],
     "correctLeaderId": "tokugawa-9",
-    "explanationJa": "第9代将軍・徳川家重は言葉が不自由でしたが、唯一その言葉を正確に解した大岡忠光を側用人として重用。また有能な田沼意次を見出して御小納戸頭取に登用するなど、優れた人事眼を発揮しました。",
+    "explanationJa": "第9代将軍・徳川家重は言葉が不自由でしたが、唯一その言葉を正確に解した大岡忠光を側用人として重用。また有能な田沼意次を見出して御側御用取次に登用するなど、優れた人事眼を発揮しました。",
     "explanationEn": "The 9th Shogun, Tokugawa Ieshige, ruled effectively through his trusted chamberlain Ooka Tadamitsu and demonstrated keen talent scouting by promoting the gifted administrator Tanuma Okitsugu.",
     "sourceNoteJa": "『徳川実紀』惇信院殿御実紀・鈴木尚『骨は語る 徳川将軍・大名家の人びと』",
     "sourceNoteEn": "Anthropological Examination of Shogunal Graves & Tokugawa Jikki"
@@ -1936,14 +1936,14 @@ export const quizQuestions: QuizQuestion[] = [
     "correctLeaderId": "tokugawa-10",
     "explanationJa": "第10代将軍・徳川家治は田沼意次を重用し、商業資本を活用した積極的な財政再建と印旛沼・手賀沼の干拓事業を推進しました。また将棋を深く愛し、プロ棋士に匹敵する詰将棋作品集を残しています。",
     "explanationEn": "The 10th Shogun, Tokugawa Ieharu, empowered Tanuma Okitsugu to modernize state finances through commercial monopolies and reclamation projects, while authoring renowned masterworks in Japanese chess (Shogi).",
-    "sourceNoteJa": "辻達也『田沼意次』・『浚明院殿御実紀』",
+    "sourceNoteJa": "藤田覚『田沼意次』・『浚明院殿御実紀』",
     "sourceNoteEn": "Historical Biography of Tanuma Okitsugu & Shogun Ieharu"
   },
   {
     "id": "q-58",
     "category": "tokugawa_shogun",
     "questionType": "achievement",
-    "questionJa": "徳川将軍家の後継者断絶を防ぐため、従来の「御三家（尾張・紀州・水戸）」に加え、新たに「御三卿（田安・一橋・清水）」を創設した第8代将軍は誰でしょう？",
+    "questionJa": "徳川将軍家の後継者断絶を防ぐため、従来の「御三家（尾張・紀州・水戸）」に加え、のちに「御三卿」となる田安家・一橋家を新たに創設した第8代将軍は誰でしょう？",
     "questionEn": "Which 8th Tokugawa Shogun established the 'Gosankyo' cadet branches (Tayasu, Hitotsubashi, Shimizu) in addition to the traditional 'Gosanke' to secure hereditary shogunal succession?",
     "options": [
       {
@@ -1968,7 +1968,7 @@ export const quizQuestions: QuizQuestion[] = [
       }
     ],
     "correctLeaderId": "tokugawa-8",
-    "explanationJa": "第8代将軍・徳川吉宗は、自身の血統から将軍後継者を継続的に供給できるよう、次男・宗武（田安家）、四男・宗尹（一橋家）、孫・重好（清水家）を祖とする「御三卿」を新設しました。後の第11代家斉や第15代慶喜はここから誕生しています。",
+    "explanationJa": "第8代将軍・徳川吉宗は、自身の血統から将軍後継者を継続的に供給できるよう、次男・宗武（田安家）と四男・宗尹（一橋家）の二家を創設し（のち9代家重が次男・重好の清水家を増設）、徳川宗家を支える「御三卿」体制の礎を築きました。後の第11代家斉や第15代慶喜はここから誕生しています。",
     "explanationEn": "The 8th Shogun, Tokugawa Yoshimune, established the three Gosankyo branches to guarantee future heirs, eventually producing later shoguns including Tokugawa Ienari and Tokugawa Yoshinobu.",
     "sourceNoteJa": "大石慎三郎『徳川吉宗とその時代』",
     "sourceNoteEn": "Historical Analysis of the Kyōhō Reforms and Gosankyo"
